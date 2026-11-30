@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26",
+  "generatedAt": "2026-11-30",
   "scores": {
     "langchain-vs-langgraph-2026": {
       "total": 94,
@@ -3456,6 +3456,24 @@
         "codeFence": 5
       },
       "wordCount": 7624
+    },
+    "hol-guard-claude-code-codex-runtime-test": {
+      "total": 75,
+      "breakdown": {
+        "wordCount": 15,
+        "tldr": 10,
+        "toc": 0,
+        "h2Count": 10,
+        "h2Emoji": 0,
+        "table": 10,
+        "image": 10,
+        "pitfall": 0,
+        "faq": 10,
+        "extLinks": 0,
+        "bannedWords": 5,
+        "codeFence": 5
+      },
+      "wordCount": 7494
     }
   }
 }
