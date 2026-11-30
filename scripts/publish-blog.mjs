@@ -7383,6 +7383,40 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'hol-guard-claude-code-codex-runtime-test',
+    title: 'HOL Guard 實測：裝在 Claude Code 與 Codex 上，危險指令幾乎全擋，但日常 15 個動作擋 9 個',
+    metaDescription:
+      'HOL Guard 3.61.0 實測：Claude Code 13 個惡意案例擋 12 個、Codex 10 個全擋，但預設等級誤擋 git diff、npm test，Codex 待審動作卡 123 秒。附隱私、移除與 SkillSpector 比較。',
+    excerpt:
+      'HOL Guard 是 hashgraph-online 的 Apache-2.0 開源工具，用 hook 在 Claude Code、Codex 執行每個工具之前攔截危險動作，接上只要 5–9 秒。實測 3.61.0 擋下 Claude Code 13 個惡意案例中的 12 個、Codex 10 個全擋，但預設等級日常 15 個動作擋 9 個——適合跑不信任 skill 的沙箱，不適合原封不動裝進主力環境。',
+    category: 'AI 工具',
+    tags: ['HOL Guard', 'Claude Code', 'Codex', 'AI Agent 資安', 'Prompt Injection', 'Hooks', 'SkillSpector'],
+    publishDate: '2026-11-30',
+    faqItems: [
+      {
+        q: 'HOL Guard 和 SkillSpector 要擇一嗎？',
+        a: '不用。SkillSpector 在裝 skill 之前靜態掃描 SKILL.md 與腳本；HOL Guard 在 agent 執行每個工具之前即時攔截。實測 SkillSpector 把下毒的 evil-helper 判 100 分 DO NOT INSTALL，HOL Guard 靜態分不出它和乾淨 skill，但會在它執行腳本時擋下。',
+      },
+      {
+        q: 'HOL Guard 會把程式碼或資料傳到雲端嗎？',
+        a: '預設不會。設定檔是 telemetry = False、sync = False，實測唯一外連是從 GitHub 下載安全規則目錄；程式碼裡有 hol.org 端點，但測試期間沒觀察到連線。',
+      },
+      {
+        q: 'agent 可以自己核准被 HOL Guard 擋下的動作嗎？',
+        a: '不行。agent 在自己的環境呼叫 hol-guard approvals approve 會回 approval_cli_blocked_in_agent_context（exit code 4），移除 hook、修改 settings.json 也會被擋，只能由人到本機核准中心按。',
+      },
+      {
+        q: '為什麼 Codex 裝了 HOL Guard 之後常卡兩分鐘？',
+        a: '需要人工審核的動作，例如 npm test、git diff、讀 .env，Codex 的 hook 會停在原地等瀏覽器核准，實測約 123 秒逾時才回拒絕。硬擋規則如 rm -rf ~ 則 0.2–0.4 秒就回。',
+      },
+      {
+        q: 'HOL Guard 怎麼移除乾淨？',
+        a: '先跑 hol-guard uninstall claude-code 與 hol-guard uninstall codex。實測 uninstall 不會停背景程序，之後要手動結束 hol-guard-runtime、確認 127.0.0.1:4882 沒在監聽，再刪掉 .hol-guard 資料夾與安裝環境。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
