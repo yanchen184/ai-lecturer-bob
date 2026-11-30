@@ -7413,6 +7413,36 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'honcho-self-hosted-agent-memory-docker',
+    title: 'Honcho 自架實測：Docker 跑起 agent 記憶，換 session 4 條偏好全答回，skills 卻只能當訊息存',
+    metaDescription:
+      'Honcho v3.6.2 用 Docker 自架實測：寫 5 句偏好、換 session 全部答回，附 deriver 預設不動的修法，並逐字驗證它能不能把 skills 跟 memory 存在一起。',
+    excerpt:
+      'Honcho 是 Plastic Labs 開源的 agent 記憶伺服器（AGPL-3.0，v3.6.2），把對話丟進去，背景用 LLM 推出「這個人是誰、要什麼」，官方 docker compose 一次起 5 個容器。實測換 session 後 4 條偏好全答回，但 API 沒有 skill 資源——SKILL.md 存得進去、讀得回來，卻不會被載入成技能。',
+    category: 'AI 工具',
+    tags: ['Honcho', 'Agent Memory', 'Claude Code', 'Docker', 'Plastic Labs', 'AI 記憶'],
+    publishDate: '2026-11-30',
+    faqItems: [
+      {
+        q: 'Honcho 可以存 skills 嗎？',
+        a: '沒有專門功能。v3.6.2 的 API 有 48 個路徑，沒有 skill 資源。SKILL.md 可以用 upload_file 存成訊息，原文完整讀回、搜尋也找得到，但 deriver 會把它拆成關於某個 peer 的事實，Honcho 也不會把它載入成 agent 的技能。',
+      },
+      {
+        q: '為什麼寫進 Honcho 之後 conclusions 一直是空的？',
+        a: 'deriver 預設要累積 512 tokens 或最舊訊息等滿 1800 秒才處理。少量短訊息會卡在門檻下，在 .env 加 DERIVER_FLUSH_ENABLED=true 並重建 deriver，實測 7.5 秒就產出 4 條結論。',
+      },
+      {
+        q: '自架 Honcho 一定要 OpenAI key 嗎？',
+        a: '一定要有 LLM key，但不限 OpenAI。預設推理用 gpt-5.4-mini、embedding 用 text-embedding-3-small；README 也提供 OpenRouter 或其他 OpenAI 相容端點的設定，模型需要支援 tool calling。',
+      },
+      {
+        q: 'Honcho 的結論是什麼語言？',
+        a: '實測輸入全是中文，deriver 產出的 conclusions 是英文；用 chat 問答時會再以中文回答。直接把 conclusions 原文注入 prompt 時要知道它是英文。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
