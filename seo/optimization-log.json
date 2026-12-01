@@ -190,5 +190,42 @@
     "reviewDate": "2026-12-15",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-02",
+    "page": "/blog/topics/",
+    "url": "https://yanchen.app/blog/topics/",
+    "type": "b_impressionsNoClicks",
+    "targetQuery": "Claude Code 教學 / Hermes Agent / AI 影片生成（topic hub 涵蓋字）",
+    "changes": [
+      {
+        "field": "title",
+        "before": "主題索引 — AI 工具、知識管理、本地 LLM 完整教學",
+        "after": "主題索引 — Claude Code、Hermes Agent、本地 LLM、AI 影片教學"
+      },
+      {
+        "field": "description",
+        "before": "依關鍵字主題整理的文章入口：手機本地 LLM、LLM Wiki、MemPalace。每個主題彙整相關文章、實測筆記、踩坑、FAQ。",
+        "after": "依主題整理的文章入口：Claude Code 與 Skills、Hermes Agent、MemPalace、LLM Wiki、手機本地 LLM、AI 影片生成。每個主題彙整實測筆記、踩坑與 FAQ，7 個主題一頁找齊。"
+      },
+      {
+        "field": "header intro",
+        "before": "如果你是從 Google 搜「手機本地 LLM」「LLM Wiki」「MemPalace」進來",
+        "after": "如果你是從 Google 搜「Claude Code」「Hermes Agent」「MemPalace」「手機本地 LLM」進來"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-02",
+        "end": "2026-11-29",
+        "impressions": 4,
+        "clicks": 0,
+        "position": 5
+      },
+      "targetQueryNote": "28 天內 GSC 未回傳此頁 query（匿名化）；改動理由是舊 description 只列 3 個主題，頁面實際有 7 個（新增的 claude-code、claude-code-skills、hermes-agent、ai-video 未出現在 snippet）"
+    },
+    "reviewDate": "2026-12-16",
+    "result": null,
+    "resultNote": null
   }
 ]
