@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-28",
+  "impressions": 4,
+  "clicks": 1,
+  "ctr": 25.0,
+  "position": 35.0,
+  "queries": [],
+  "pages": [
+    {
+      "page": "/",
+      "impressions": 2,
+      "clicks": 1,
+      "ctr": 50.0,
+      "position": 19
+    },
+    {
+      "page": "/blog/k8s/nodeport-three-services/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 99
+    },
+    {
+      "page": "/style/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3
+    }
+  ]
+}
