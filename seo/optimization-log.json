@@ -141,5 +141,54 @@
     "reviewDate": "2026-12-12",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-01",
+    "page": "/blog/k8s/k8s-learning-roadmap/",
+    "url": "https://yanchen.app/blog/k8s/k8s-learning-roadmap/",
+    "type": "c_internalLinks",
+    "targetQuery": "k8s",
+    "changes": [
+      {
+        "field": "body (Stage 1)",
+        "before": "Stage 1 只有概念名稱表，正文對系列文章的連結 0 篇（爬蟲計 k8sOutLinks=1，僅系列首頁）",
+        "after": "新增 H3「Stage 1 每個概念對應哪一篇？」對照表，連到 23 篇 K8s 系列文章（含 kubernetes-intro、deployment-intro、deployment-scale、nodeport-three-services）"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-01",
+        "end": "2026-11-28",
+        "impressions": 0,
+        "clicks": 0,
+        "position": null
+      },
+      "linkedTargets28d": [
+        {
+          "page": "/blog/k8s/kubernetes-intro/",
+          "impressions": 8,
+          "clicks": 0,
+          "position": 32.8,
+          "inboundCount": 2,
+          "topQuery": "k8s"
+        },
+        {
+          "page": "/blog/k8s/deployment-intro/",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 7
+        },
+        {
+          "page": "/blog/k8s/deployment-scale/",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 9
+        }
+      ],
+      "note": "只改 roadmap 頁本身；kubernetes-intro／deployment-intro／nodeport 仍在 14 天觀察期，未動其內容，但其 inbound 增加，回看時需一併考量"
+    },
+    "reviewDate": "2026-12-15",
+    "result": null,
+    "resultNote": null
   }
 ]

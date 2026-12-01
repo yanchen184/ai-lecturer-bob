@@ -9078,6 +9078,20 @@ spec:
 | 5 個維運技能 | Probe / Resource / HPA / RBAC / NetworkPolicy |
 | 工具 | kubectl / Helm / k9s / kubectx / kubens |
 
+### Stage 1 每個概念對應哪一篇？
+
+| 主題 | 系列文章 |
+|------|------|
+| 入門 | [K8s 是什麼？Kubernetes 入門](/blog/k8s/kubernetes-intro)、[Docker 和 Kubernetes 差在哪](/blog/k8s/docker-vs-kubernetes) |
+| Pod | [第一個 Pod 完整 CRUD](/blog/k8s/first-pod-crud)、[Pod 生命週期與排錯](/blog/k8s/pod-lifecycle-troubleshoot) |
+| Deployment | [K8s Deployment 是什麼](/blog/k8s/deployment-intro)、[kubectl scale 擴縮容](/blog/k8s/deployment-scale)、[滾動更新與回滾](/blog/k8s/rolling-update-rollback) |
+| Service | [ClusterIP Service 入門](/blog/k8s/clusterip-service)、[Kubernetes NodePort 是什麼](/blog/k8s/nodeport-three-services) |
+| Ingress | [Kubernetes Ingress 入門](/blog/k8s/kubernetes-ingress-intro)、[Ingress Host-based 路由 + TLS](/blog/k8s/ingress-host-tls) |
+| ConfigMap / Secret | [ConfigMap 教學](/blog/k8s/configmap-intro)、[Secret 教學](/blog/k8s/secret-rbac-mysql) |
+| PV / StatefulSet | [K8s PV PVC 是什麼](/blog/k8s/pv-pvc-intro)、[StorageClass + StatefulSet](/blog/k8s/storageclass-statefulset-mysql) |
+| 維運技能 | [Probe](/blog/k8s/probe-liveness-readiness-startup)、[Resource limits 與 QoS](/blog/k8s/resource-limits-qos-oomkilled)、[HPA](/blog/k8s/hpa-autoscale-loadtest)、[RBAC](/blog/k8s/rbac-readonly-user)、[NetworkPolicy](/blog/k8s/networkpolicy-intro) |
+| 工具 | [kubectl 指令大全](/blog/k8s/kubectl-cheatsheet)、[Helm 是什麼](/blog/k8s/helm-intro)、[K8s YAML 範例大全](/blog/k8s/k8s-yaml-cheatsheet) |
+
 **接下來該做的事**：
 - 把這 40 篇做完整實作
 - 在自己的小專案上跑一套
