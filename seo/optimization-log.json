@@ -227,5 +227,45 @@
     "reviewDate": "2026-12-16",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-03",
+    "page": "/blog/pollinations-free-image-api-no-signup/",
+    "url": "https://yanchen.app/blog/pollinations-free-image-api-no-signup/",
+    "type": "b_impressionsNoClicks",
+    "targetQuery": "pollinations api / 免費生圖 api（GSC query 匿名化，依頁面主題推定）",
+    "changes": [
+      {
+        "field": "title/H1",
+        "before": "Pollinations 免費生圖 API:不用註冊、不用 key、一行 URL 就出圖(附實測坑)",
+        "after": "Pollinations API 教學：免註冊、免 key 的免費生圖 API，一行 URL 出圖"
+      },
+      {
+        "field": "description",
+        "before": "Pollinations 是我看過門檻最低的生圖 API —— 不用註冊、不用 API key、不用綁信用卡,把 prompt 塞進一個 URL、curl 一下就回一張圖。這篇把它「URL 即 API」的設計、實測坑(…)…（291 字，SERP 只露出前段且為涵蓋範圍清單）",
+        "after": "Pollinations 是開源（MIT）的免費生圖 API：不用註冊、不用 API key，把 prompt 塞進網址、curl 一下就回一張圖。實測同 seed 兩次 md5 相同、傳不存在的 model 不報錯而是靜默 fallback——附 curl 與 Node.js 範例，以及 2025 年起的浮水印政策。"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-03",
+        "end": "2026-11-30",
+        "impressions": 2,
+        "clicks": 0,
+        "position": 2.5
+      },
+      "window91d": {
+        "start": "2026-09-01",
+        "end": "2026-11-30",
+        "impressions": 27,
+        "clicks": 0,
+        "position": 4.6
+      },
+      "targetQueryNote": "GSC 未回傳此頁任何 query（匿名化）；選此頁理由：b 類中 9 月以來曝光最多（27）且平均排名 4.6 仍 0 點擊，舊 description 291 字、標點半形。內文（Firestore content）未動。"
+    },
+    "skipped": "b 類 kubernetes-intro／deployment-intro／nodeport／topics 在觀察期；k8s-learning-roadmap 12-01 改過；ohwx-companion 2026-07-07 已做過 musubi-tuner 標題優化，本次不動",
+    "reviewDate": "2026-12-17",
+    "result": null,
+    "resultNote": null
   }
 ]

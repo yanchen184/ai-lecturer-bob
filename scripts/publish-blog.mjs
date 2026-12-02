@@ -1366,9 +1366,9 @@ const posts = [
   },
   {
     slug: 'pollinations-free-image-api-no-signup',
-    title: 'Pollinations 免費生圖 API:不用註冊、不用 key、一行 URL 就出圖(附實測坑)',
+    title: 'Pollinations API 教學：免註冊、免 key 的免費生圖 API，一行 URL 出圖',
     excerpt:
-      'Pollinations 是我看過門檻最低的生圖 API —— 不用註冊、不用 API key、不用綁信用卡,把 prompt 塞進一個 URL、curl 一下就回一張圖。這篇把它「URL 即 API」的設計、實測坑(/models 清單跟文件對不上、傳不存在的 model 不報錯而是靜默 fallback)、seed 決定性、匿名與註冊 tier 的差別、2025 之後的 watermark 政策、Referrer / Bearer 兩種認證都寫清楚,附可直接抄的 curl 與 Node.js 範例。本文 2 張配圖全是用 Pollinations 匿名 API 當場生的。',
+      'Pollinations 是開源（MIT）的免費生圖 API：不用註冊、不用 API key，把 prompt 塞進網址、curl 一下就回一張圖。實測同 seed 兩次 md5 相同、傳不存在的 model 不報錯而是靜默 fallback——附 curl 與 Node.js 範例，以及 2025 年起的浮水印政策。',
     category: '工程實作',
     tags: [
       'Pollinations',

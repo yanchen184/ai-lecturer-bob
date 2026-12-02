@@ -6,6 +6,7 @@
  * 用法：
  *   node scripts/update-blog-seo.mjs              # dry-run（只列出要改什麼）
  *   node scripts/update-blog-seo.mjs --apply      # 真的寫入
+ *   node scripts/update-blog-seo.mjs <slug> --apply  # 只寫指定 slug
  */
 
 import { readFileSync } from 'node:fs'
@@ -74,6 +75,14 @@ const updates = [
     newExcerpt:
       'musubi-tuner 在 Windows + RTX 4070 訓練 Wan 2.2 i2v LoRA 的完整避雷 SOP：5 次 BSOD、19 次訓練失敗換來 8 個地雷區。含 dataset 準備、訓練參數、每個地雷的症狀與解法，最後把訓好的卡通形象 LoRA 做成 scroll-aware 浮動角色掛上個人網站。',
   },
+  {
+    // 2026-12-03 CTR 優化：GSC 2026-09-01～11-30 共 27 曝光 0 點擊，平均排名 4.6（query 匿名化）。
+    slug: 'pollinations-free-image-api-no-signup',
+    newTitle:
+      'Pollinations API 教學：免註冊、免 key 的免費生圖 API，一行 URL 出圖',
+    newExcerpt:
+      'Pollinations 是開源（MIT）的免費生圖 API：不用註冊、不用 API key，把 prompt 塞進網址、curl 一下就回一張圖。實測同 seed 兩次 md5 相同、傳不存在的 model 不報錯而是靜默 fallback——附 curl 與 Node.js 範例，以及 2025 年起的浮水印政策。',
+  },
 ]
 
 // 同 slug 可能有多筆 doc（歷史 addDoc 殘留）。build dedup 只留
@@ -140,8 +149,17 @@ const apply = process.argv.includes('--apply')
 
 const accessToken = apply ? await getOwnerAccessToken() : null
 
+const onlySlugs = process.argv.slice(2).filter((a) => !a.startsWith('--'))
+const targets = onlySlugs.length
+  ? updates.filter((u) => onlySlugs.includes(u.slug))
+  : updates
+if (onlySlugs.length && targets.length !== onlySlugs.length) {
+  console.error('No matching slug in updates:', onlySlugs)
+  process.exit(1)
+}
+
 let anyFail = false
-for (const u of updates) {
+for (const u of targets) {
   console.log(`\n[${u.slug}]`)
   const doc = await queryBySlug(u.slug)
   if (!doc) {
