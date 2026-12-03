@@ -267,5 +267,44 @@
     "reviewDate": "2026-12-17",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-04",
+    "page": "/blog/ohwx-companion/",
+    "url": "https://yanchen.app/blog/ohwx-companion/",
+    "type": "b_impressionsNoClicks",
+    "targetQuery": "musubi tuner（2026-05 GSC 有回傳，排名 4–6；近 28 天 query 匿名化）",
+    "changes": [
+      {
+        "field": "title/H1",
+        "before": "musubi-tuner Windows 訓練 LoRA：19 次失敗換來的 8 個地雷（RTX 4070）",
+        "after": "musubi-tuner 教學：Windows + RTX 4070 訓練 Wan 2.2 LoRA 的 8 個錯誤與修法"
+      },
+      {
+        "field": "description",
+        "before": "musubi-tuner 在 Windows + RTX 4070 訓練 Wan 2.2 i2v LoRA 的完整避雷 SOP：5 次 BSOD、19 次訓練失敗換來 8 個地雷區。含 dataset 準備、訓練參數、每個地雷的症狀與解法，最後把訓好的卡通形象 LoRA 做成 scroll-aware 浮動角色掛上個人網站。",
+        "after": "musubi-tuner 在 Windows 訓練 Wan 2.2 i2v LoRA 卡在 step 0、cp950 編碼錯誤、KeyError latents_image？8 個錯誤附根因與修法，加上可直接抄的 .bat——RTX 4070 12GB 實測 960 step、1 小時 28 分跑完。"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-04",
+        "end": "2026-12-01",
+        "impressions": 3,
+        "clicks": 0,
+        "position": 5.7
+      },
+      "window90d": {
+        "start": "2026-09-03",
+        "end": "2026-12-01",
+        "impressions": 25,
+        "clicks": 0,
+        "position": 6.7
+      },
+      "note": "選此頁理由：不在觀察期的 b 類文章中 28 天曝光最多；2026-07-07 標題優化後仍 0 點擊。內文（Firestore content）未動。"
+    },
+    "reviewDate": "2026-12-18",
+    "result": null,
+    "resultNote": null
   }
 ]

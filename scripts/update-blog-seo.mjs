@@ -67,13 +67,12 @@ const updates = [
       'Hermes Agent 在 Mac 的完整安裝與內網 LLM proxy 接法。hermes -z 跑完 exit 0、stdout 完全空白？根因是 OpenAI-compatible wrapper 缺 4 件事：/v1/models、usage 欄位、SSE streaming 格式、system_fingerprint。本文從 0 安裝 Hermes 到真正接通，每個坑附症狀與修法，最後附完整 wrapper 檢查清單。',
   },
   {
-    // 2026-07-07 CTR 優化：GSC 28 天 60 曝光 0 點擊，query「musubi tuner」pos 5 卻沒人點 —
-    // 舊題「19 次失敗才訓出 LoRA：Windows + RTX 4070 的 8 個地雷」完全沒出現 musubi-tuner。
+    // 2026-12-04 CTR 優化：GSC 2026-09-03～12-01 共 25 曝光 0 點擊，平均排名 6.7。
     slug: 'ohwx-companion',
     newTitle:
-      'musubi-tuner Windows 訓練 LoRA：19 次失敗換來的 8 個地雷（RTX 4070）',
+      'musubi-tuner 教學：Windows + RTX 4070 訓練 Wan 2.2 LoRA 的 8 個錯誤與修法',
     newExcerpt:
-      'musubi-tuner 在 Windows + RTX 4070 訓練 Wan 2.2 i2v LoRA 的完整避雷 SOP：5 次 BSOD、19 次訓練失敗換來 8 個地雷區。含 dataset 準備、訓練參數、每個地雷的症狀與解法，最後把訓好的卡通形象 LoRA 做成 scroll-aware 浮動角色掛上個人網站。',
+      'musubi-tuner 在 Windows 訓練 Wan 2.2 i2v LoRA 卡在 step 0、cp950 編碼錯誤、KeyError latents_image？8 個錯誤附根因與修法，加上可直接抄的 .bat——RTX 4070 12GB 實測 960 step、1 小時 28 分跑完。',
   },
   {
     // 2026-12-03 CTR 優化：GSC 2026-09-01～11-30 共 27 曝光 0 點擊，平均排名 4.6（query 匿名化）。
