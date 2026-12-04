@@ -306,5 +306,42 @@
     "reviewDate": "2026-12-18",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-05",
+    "page": "/blog/topics/ai-video/",
+    "url": "https://yanchen.app/blog/topics/ai-video/",
+    "type": "b_impressionsNoClicks",
+    "targetQuery": "AI 影片生成 / ComfyUI Wan 2.2 教學（GSC query 匿名化，依頁面主題推定）",
+    "changes": [
+      {
+        "field": "title",
+        "before": "AI 影片生成完整指南 — Wan 2.2 / LoRA 訓練 / RTX 4070 本地實測",
+        "after": "AI 影片生成教學：ComfyUI + Wan 2.2 在 RTX 4070 本機實測"
+      },
+      {
+        "field": "H1",
+        "before": "AI 影片生成完整指南：Wan 2.2 + LoRA 訓練 + 本地 / 雲端實測",
+        "after": "AI 影片生成教學：ComfyUI + Wan 2.2 本機實測、短片拆解與 LoRA 訓練"
+      },
+      {
+        "field": "hero paragraph",
+        "before": "2026 年想自己跑 AI 影片，主流選項是 Wan 2.2 模型（開源、品質接近 Sora）+ ComfyUI（本地）/ fal.ai（雲端）+ LoRA 訓練角色一致性。本頁集合我在 RTX 4070 12GB 上跑通 I2V、用 fal.ai 訓商用 LoRA、把卡通形象訓進 Wan 2.2 掛上個人網站的完整實戰。",
+        "after": "AI 影片怎麼在自己的電腦上做？本頁整理我在 RTX 4070 12GB 上用 ComfyUI 跑 Wan 2.2 的實測：寫實貓、萌寵短劇、K-pop 跳舞、運鏡術語各怎麼做，哪些鏡頭會變形。要固定角色，另有 fal.ai 雲端（$9、131 分鐘）與 musubi-tuner 本機兩種 LoRA 訓練紀錄。"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-05",
+        "end": "2026-12-02",
+        "impressions": 3,
+        "clicks": 0,
+        "position": 7
+      },
+      "note": "選此頁理由：不在觀察期的 b 類中 28 天曝光最多；頁面已收 32 篇文章，舊 title 與首段只涵蓋早期 LoRA／I2V 文。meta description 未動：metaDescription 同時顯示在 /blog/topics/ 的卡片，該頁觀察到 2026-12-16。"
+    },
+    "reviewDate": "2026-12-19",
+    "result": null,
+    "resultNote": null
   }
 ]

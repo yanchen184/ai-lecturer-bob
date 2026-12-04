@@ -281,12 +281,12 @@ export const topics: TopicConfig[] = [
   {
     slug: 'ai-video',
     title: 'AI 影片生成完整指南',
-    metaTitle: 'AI 影片生成完整指南 — Wan 2.2 / LoRA 訓練 / RTX 4070 本地實測',
+    metaTitle: 'AI 影片生成教學：ComfyUI + Wan 2.2 在 RTX 4070 本機實測',
     metaDescription:
       '想用 AI 生影片但不知道從哪開始？本頁集合 Wan 2.2 影片模型、fal.ai 雲端 LoRA 訓練、RTX 4070 本地 ComfyUI 跑 I2V、musubi-tuner Windows 訓 LoRA 的完整實戰。從雲端到本地、從圖到影片。',
-    h1: 'AI 影片生成完整指南：Wan 2.2 + LoRA 訓練 + 本地 / 雲端實測',
+    h1: 'AI 影片生成教學：ComfyUI + Wan 2.2 本機實測、短片拆解與 LoRA 訓練',
     heroParagraph:
-      '2026 年想自己跑 AI 影片，主流選項是 Wan 2.2 模型（開源、品質接近 Sora）+ ComfyUI（本地）/ fal.ai（雲端）+ LoRA 訓練角色一致性。本頁集合我在 RTX 4070 12GB 上跑通 I2V、用 fal.ai 訓商用 LoRA、把卡通形象訓進 Wan 2.2 掛上個人網站的完整實戰。',
+      'AI 影片怎麼在自己的電腦上做？本頁整理我在 RTX 4070 12GB 上用 ComfyUI 跑 Wan 2.2 的實測：寫實貓、萌寵短劇、K-pop 跳舞、運鏡術語各怎麼做，哪些鏡頭會變形。要固定角色，另有 fal.ai 雲端（$9、131 分鐘）與 musubi-tuner 本機兩種 LoRA 訓練紀錄。',
     intro: [
       '**Wan 2.2 是什麼？** 阿里巴巴開源的影片生成模型，2026 年最熱的開源 video diffusion model 之一。雙 transformer 架構、支援 I2V / T2V、社群 LoRA 生態豐富。品質接近 Sora，但你可以自己跑、自己訓。',
       '**該選雲端還本地？** 想試水溫、不想搞硬體 → fal.ai 雲端 LoRA 訓練（$9 / 131 分鐘）。想自己控、長期算成本划算 → 本地 ComfyUI + RTX 4070 12GB 跑得動 14B 模型（用 lightx2v 4-step LoRA 加速）。',
