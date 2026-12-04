@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "impressions": 3,
+  "clicks": 1,
+  "ctr": 33.33,
+  "position": 3.7,
+  "queries": [],
+  "pages": [
+    {
+      "page": "/",
+      "impressions": 2,
+      "clicks": 1,
+      "ctr": 50.0,
+      "position": 3
+    },
+    {
+      "page": "/blog/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5
+    }
+  ]
+}
