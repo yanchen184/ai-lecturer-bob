@@ -7477,6 +7477,36 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'claude-code-hooks-auto-open-short-videos-windows',
+    title: 'Claude Code hooks 實作：開工自動開 IG、YouTube、抖音，做完自動關（Windows）',
+    metaDescription:
+      '用 Claude Code hooks 做出 Warren Reel 裡的摸魚工具：UserPromptSubmit 開短影音、Stop 關窗，處理按 Esc 時 Stop 不觸發、只關自己開的 Chrome 視窗，Windows 實測 10/10。',
+    excerpt:
+      'Warren 在 IG Reel 秀了一個 Claude Code 開工就自動打開 IG、YouTube、抖音，做完自動關掉的小工具；我用 UserPromptSubmit 和 Stop 兩個 hook 在 Windows 做出可用版 moyu。真實 Claude Code 送出指令後 3 秒內開齊 3 個視窗、做完全關，按 Esc 時 Stop 不會觸發要另外盯 transcript——好玩，但正經用途是換成完成提示音。',
+    category: 'AI 工具',
+    tags: ['Claude Code', 'Claude Code hooks', 'UserPromptSubmit', 'Stop hook', 'Windows', 'Python', 'vibe coding'],
+    publishDate: '2026-12-05',
+    faqItems: [
+      {
+        q: 'Claude Code 開工自動開短影音要用哪些 hook？',
+        a: '最少兩個：UserPromptSubmit 在送出指令時開窗，要設 async: true 才不會擋住 Claude；Stop 在回應結束時關窗。moyu 另外接了 StopFailure、SessionEnd，以及 Notification 的 permission_prompt、elicitation_dialog、idle_prompt，要你授權或回答時也會關窗。',
+      },
+      {
+        q: '按 Esc 中斷 Claude Code，為什麼 Stop hook 沒有觸發？',
+        a: '官方文件寫明使用者中斷時不會執行 Stop hook。moyu 的做法是讓開窗程序留著讀 hook 輸入的 transcript_path，看到 [Request interrupted by user 就關窗，實測按 Esc 後 0.8 秒視窗歸零。這段文字不是官方 API，改版可能失效。',
+      },
+      {
+        q: '怎麼避免把自己平常開的 Chrome 一起關掉？',
+        a: '開窗一律用專用的 Chrome 設定檔。Chrome 會建立一個類別為 Chrome_MessageWindow、標題是設定檔路徑的隱藏視窗，用它找出那個 Chrome 的 pid，只對同 pid 的視窗送 WM_CLOSE。實測另外開著的 Chrome 兩輪都沒被關。',
+      },
+      {
+        q: '背景的 claude -p 任務會不會也跳出短影音？',
+        a: 'hooks 對 claude -p 一樣會觸發。moyu 檢查 CLAUDE_CODE_ENTRYPOINT，以 sdk 開頭（實測 claude -p 是 sdk-cli）就直接結束。這個變數沒有列在官方環境變數文件，是實際觀察到的值。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
