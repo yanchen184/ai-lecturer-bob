@@ -369,11 +369,23 @@ details[open] > summary .toc-caret {
   height: 100%;
   border: 0;
 }
+/* Shorts（@[youtube](https://youtube.com/shorts/id)）：直式 9:16，置中限寬 */
+.blog-prose figure.yt-embed.yt-short {
+  max-width: 360px;
+  padding-top: 0;
+  aspect-ratio: 9 / 16;
+  margin-left: auto;
+  margin-right: auto;
+}
 @media (max-width: 640px) {
   .blog-prose figure.yt-embed {
     border-width: 2px;
     box-shadow: 3px 3px 0 #000;
     margin: 1rem 0;
+  }
+  .blog-prose figure.yt-embed.yt-short {
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 /* Kroki / Mermaid 圖（markdown.ts 內聯成 <figure data-kroki>）：
