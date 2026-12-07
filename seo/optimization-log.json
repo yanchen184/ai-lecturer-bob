@@ -343,5 +343,55 @@
     "reviewDate": "2026-12-19",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-08",
+    "page": "/style/",
+    "url": "https://yanchen.app/style/",
+    "type": "b_impressionsNoClicks",
+    "targetQuery": "前端設計風格 / neubrutalism（GSC query 匿名化；歷史唯一回傳 query 為「ai講師」，依頁面內容對準設計風格意圖）",
+    "changes": [
+      {
+        "field": "title",
+        "before": "設計風格目錄 — AI 講師陳彥彤YC",
+        "after": "5 種前端設計風格範本：Neubrutalism、視差敘事、Anti-Polish 配色一覽｜陳彥彤 YC"
+      },
+      {
+        "field": "description",
+        "before": "五種 2025 前端設計語言範本展示：Neubrutalism、Nature Distilled、Motion-Driven、Parallax Storytelling、Anti-Polish。",
+        "after": "Neubrutalism（新野獸派）、Nature Distilled、Motion-Driven、Parallax Storytelling、Anti-Polish 五種前端設計風格，每款附 4 色配色、風格關鍵字與適合的產品類型；本站首頁就是 Neubrutalism 的實作。"
+      },
+      {
+        "field": "H1",
+        "before": "設計風格範本庫",
+        "after": "前端設計風格範本庫"
+      },
+      {
+        "field": "hero paragraph",
+        "before": "收錄 5 種 2025 前端設計語言，對應不同產品氣質與品牌調性。本站主視覺採用 Neubrutalism，其它幾款作為設計教材與風格參考。若有企業內訓 / 形象網站改版需求，可以挑選喜歡的風格當作溝通起點。",
+        "after": "5 種前端設計風格，每款列出 4 色配色、關鍵字與適合的產品：高對比個人品牌選 Neubrutalism（本站首頁就是），教育型產品選 Nature Distilled，作品集或 Launch Page 選 Motion-Driven，長篇故事選 Parallax Storytelling，獨立創作者選 Anti-Polish。有企業內訓或形象網站改版需求，可以挑一款當溝通起點。"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-08",
+        "end": "2026-12-05",
+        "impressions": 19,
+        "clicks": 0,
+        "position": 2.9
+      },
+      "allTimeGscDaily": {
+        "start": "2026-09-08",
+        "end": "2026-12-05",
+        "impressions": 29,
+        "clicks": 1,
+        "note": "public/gsc-daily 逐日 pages 加總"
+      },
+      "targetQueryNote": "28 天內 GSC 未回傳此頁 query（匿名化）"
+    },
+    "skipped": "a 類「陳彥彤」→ / 是站主本名，首頁 title 已以「陳彥彤 YC」開頭且 Person JSON-LD 已含此名，28 天僅 2 曝光，無可對準的欄位；b 類 kubernetes-intro／deployment-intro／topics／ohwx-companion／ai-video／pollinations／nodeport 在觀察期；/style/ 為不在觀察期、28 天曝光最多（19）且從未優化的頁",
+    "reviewDate": "2026-12-22",
+    "result": null,
+    "resultNote": null
   }
 ]
