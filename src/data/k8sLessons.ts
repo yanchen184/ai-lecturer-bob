@@ -2714,16 +2714,16 @@ Deployment = 一個團隊做事
     slug: 'deployment-scale',
     order: 14,
     group: 'workload',
-    title: 'kubectl scale 擴縮容實戰：流量大了怎麼辦？',
+    title: 'kubectl scale 擴縮容教學：一行指令調整 Deployment 的 Pod 數量',
     excerpt:
-      '流量翻倍要擴容、半夜沒人要縮容。Deployment 一個 scale 指令搞定，不用重啟、不用停機。這篇實測 3 → 5 → 2 的全流程。',
+      'kubectl scale deployment 一行指令調整 Pod 副本數，擴容、縮容都不用重啟服務。在 k3s 兩節點叢集示範從 3 擴到 10 個 Pod 並自動分散到各 Node、再縮回 3，附 scale 0 暫停服務、水平與垂直擴縮容對照。',
     publishDate: '2026-05-11',
     tags: ['Kubernetes', 'scale', '擴縮容', 'Deployment'],
     readingTime: 7,
     content: `
 ## 平常 3 個 Pod 夠用，週年慶流量 10 倍怎麼辦？
 
-[上一篇](/blog/k8s/deployment-intro)講了 Deployment 怎麼維持副本數。這篇要回答更實用的問題：**流量暴增的時候怎麼擴 Pod？流量退了又怎麼縮回來？**
+[上一篇](/blog/k8s/deployment-intro)講了 Deployment 怎麼維持副本數。這篇用 \`kubectl scale\` 回答更實用的問題：**流量暴增的時候怎麼擴 Pod？流量退了又怎麼縮回來？**
 
 電商網站平常每秒一千個請求，三個 Pod 處理綽綽有餘。週年慶預估十倍流量 — 一秒一萬個請求。三個 Pod 撐爆，回應時間從 100ms 飆到 5 秒，使用者直接關掉，營收腰斬。
 

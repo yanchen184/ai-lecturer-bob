@@ -393,5 +393,43 @@
     "reviewDate": "2026-12-22",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-09",
+    "page": "/blog/k8s/deployment-scale/",
+    "url": "https://yanchen.app/blog/k8s/deployment-scale/",
+    "type": "b_impressionsNoClicks",
+    "targetQuery": "kubectl scale / k8s 擴縮容（GSC query 匿名化，依頁面主題推定）",
+    "changes": [
+      {
+        "field": "title/H1",
+        "before": "kubectl scale 擴縮容實戰：流量大了怎麼辦？",
+        "after": "kubectl scale 擴縮容教學：一行指令調整 Deployment 的 Pod 數量"
+      },
+      {
+        "field": "description",
+        "before": "流量翻倍要擴容、半夜沒人要縮容。Deployment 一個 scale 指令搞定，不用重啟、不用停機。這篇實測 3 → 5 → 2 的全流程。（正文實際示範 3 → 10 → 3，與 description 不符）",
+        "after": "kubectl scale deployment 一行指令調整 Pod 副本數，擴容、縮容都不用重啟服務。在 k3s 兩節點叢集示範從 3 擴到 10 個 Pod 並自動分散到各 Node、再縮回 3，附 scale 0 暫停服務、水平與垂直擴縮容對照。"
+      },
+      {
+        "field": "opening paragraph",
+        "before": "這篇要回答更實用的問題：",
+        "after": "這篇用 `kubectl scale` 回答更實用的問題："
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-09",
+        "end": "2026-12-06",
+        "impressions": 3,
+        "clicks": 0,
+        "position": 8.7
+      },
+      "targetQueryNote": "28 天內 GSC 未回傳此頁 query；public/gsc-daily 歷史也無此頁 query 紀錄"
+    },
+    "skipped": "a 類「陳彥彤」→ / 12-08 已判定不改；b 類 /style/、kubernetes-intro、deployment-intro、topics、ai-video、ohwx-companion、pollinations、nodeport 在觀察期；deployment-scale 為不在觀察期、28 天曝光最多（3）且排名 8.7 在第一頁邊緣的頁。c 類首頁內鏈留待之後",
+    "reviewDate": "2026-12-23",
+    "result": null,
+    "resultNote": null
   }
 ]
