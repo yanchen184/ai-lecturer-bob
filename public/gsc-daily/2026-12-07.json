@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-07",
+  "impressions": 1,
+  "clicks": 0,
+  "ctr": 0.0,
+  "position": 8.0,
+  "queries": [
+    {
+      "query": "陳彥彤",
+      "page": "/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    }
+  ],
+  "pages": [
+    {
+      "page": "/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    }
+  ]
+}
