@@ -82,6 +82,14 @@ const updates = [
     newExcerpt:
       'Pollinations 是開源（MIT）的免費生圖 API：不用註冊、不用 API key，把 prompt 塞進網址、curl 一下就回一張圖。實測同 seed 兩次 md5 相同、傳不存在的 model 不報錯而是靜默 fallback——附 curl 與 Node.js 範例，以及 2025 年起的浮水印政策。',
   },
+  {
+    // 2026-12-10 CTR 優化：GSC 2026-11-10～12-07 共 2 曝光 0 點擊，平均排名 3.5；歷史 query「ai purple problem」。
+    slug: 'ai-frontend-purple-problem-explained',
+    newTitle:
+      'AI Purple Problem 是什麼？AI 寫的前端為什麼都是紫色漸層（附反 AI 味 prompt）',
+    newExcerpt:
+      'AI purple problem 指 LLM 寫的前端幾乎都是紫色漸層、Inter 字體加三欄卡片：Tailwind UI 預設的 indigo-500 大量進入訓練資料，模型再往中位數收斂。文內照 Anthropic 的字體、色彩、動畫、空間四個維度拆解，附可直接貼進 CLAUDE.md、.cursorrules、GPT 自訂指令的 system prompt 範本與自我檢查清單。',
+  },
 ]
 
 // 同 slug 可能有多筆 doc（歷史 addDoc 殘留）。build dedup 只留
