@@ -3545,7 +3545,7 @@
         "bannedWords": 5,
         "codeFence": 5
       },
-      "wordCount": 4530
+      "wordCount": 4409
     },
     "game-development-skill-lessons-checklist": {
       "total": 70,
@@ -3563,7 +3563,7 @@
         "bannedWords": 5,
         "codeFence": 5
       },
-      "wordCount": 3775
+      "wordCount": 3627
     },
     "manage-ai-workers-queue-token-budget-handover": {
       "total": 70,
@@ -3581,7 +3581,7 @@
         "bannedWords": 5,
         "codeFence": 5
       },
-      "wordCount": 4518
+      "wordCount": 4376
     }
   }
 }
