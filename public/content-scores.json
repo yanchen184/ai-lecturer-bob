@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-10",
   "scores": {
     "langchain-vs-langgraph-2026": {
       "total": 94,
@@ -3528,6 +3528,60 @@
         "codeFence": 5
       },
       "wordCount": 11243
+    },
+    "polish-15-board-games-one-ai-worker-each": {
+      "total": 70,
+      "breakdown": {
+        "wordCount": 15,
+        "tldr": 10,
+        "toc": 0,
+        "h2Count": 10,
+        "h2Emoji": 0,
+        "table": 10,
+        "image": 10,
+        "pitfall": 0,
+        "faq": 5,
+        "extLinks": 0,
+        "bannedWords": 5,
+        "codeFence": 5
+      },
+      "wordCount": 4530
+    },
+    "game-development-skill-lessons-checklist": {
+      "total": 70,
+      "breakdown": {
+        "wordCount": 15,
+        "tldr": 10,
+        "toc": 0,
+        "h2Count": 10,
+        "h2Emoji": 0,
+        "table": 10,
+        "image": 10,
+        "pitfall": 0,
+        "faq": 5,
+        "extLinks": 0,
+        "bannedWords": 5,
+        "codeFence": 5
+      },
+      "wordCount": 3775
+    },
+    "manage-ai-workers-queue-token-budget-handover": {
+      "total": 70,
+      "breakdown": {
+        "wordCount": 15,
+        "tldr": 10,
+        "toc": 0,
+        "h2Count": 10,
+        "h2Emoji": 0,
+        "table": 10,
+        "image": 10,
+        "pitfall": 0,
+        "faq": 5,
+        "extLinks": 0,
+        "bannedWords": 5,
+        "codeFence": 5
+      },
+      "wordCount": 4518
     }
   }
 }
