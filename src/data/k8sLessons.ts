@@ -151,6 +151,21 @@ StatefulSet← DB 這種有狀態的服務需要固定身份
 
 **順著因果鏈學，就不會亂**。這也是這個系列的鋪陳方式——從第 1 篇到第 40 篇，每一篇都是上一篇沒解決的問題引出來的。
 
+### 因果鏈上每個概念的教學文
+
+想先看全貌，讀 [K8s 八大核心概念總覽](/blog/k8s/k8s-eight-concepts-overview)；想照順序學，看 [K8s 學習路線圖](/blog/k8s/k8s-learning-roadmap)。單一概念直接跳：
+
+| 概念 | 解決的問題 | 教學文 |
+|---|---|---|
+| Pod | 容器要包一層 | [第一個 Pod 完整 CRUD](/blog/k8s/first-pod-crud) |
+| Service | Pod IP 會變 | [ClusterIP Service 入門](/blog/k8s/clusterip-service) |
+| Ingress | 要用域名連進來 | [Kubernetes Ingress 入門](/blog/k8s/kubernetes-ingress-intro) |
+| ConfigMap | 設定不能寫死在 image | [ConfigMap 教學](/blog/k8s/configmap-intro) |
+| Secret | 密碼不能明文 | [Secret 教學](/blog/k8s/secret-rbac-mysql) |
+| Volume | Pod 重啟資料會消失 | [K8s PV PVC 是什麼](/blog/k8s/pv-pvc-intro) |
+| Deployment | Pod 掛了不會自動補 | [K8s Deployment 是什麼](/blog/k8s/deployment-intro) |
+| StatefulSet | DB 需要固定身份 | [StorageClass + StatefulSet 跑 MySQL](/blog/k8s/storageclass-statefulset-mysql) |
+
 ## 重點整理
 
 - **Docker 撐不住的場景**:跨機器、故障恢復、彈性擴縮容、滾動更新、服務發現——這 5 件事 Docker Compose 一個都不會

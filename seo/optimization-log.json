@@ -44,8 +44,31 @@
       }
     },
     "reviewDate": "2026-12-11",
-    "result": null,
-    "resultNote": null
+    "result": {
+      "window": {
+        "start": "2026-11-27",
+        "end": "2026-12-08",
+        "days": 12,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "impressions": 1,
+      "clicks": 0,
+      "position": 99,
+      "targetQuery": {
+        "query": "node port",
+        "impressions": 0,
+        "clicks": 0,
+        "position": null
+      },
+      "window28d": {
+        "start": "2026-11-11",
+        "end": "2026-12-08",
+        "impressions": 1,
+        "clicks": 0,
+        "position": 99
+      }
+    },
+    "resultNote": "改後 12 天 1 曝光 0 點擊、排名 99（改前 28 天 3 曝光、排名 40）；目標 query「node port」改後無曝光。樣本太小，無法判定改動效果，未見改善。"
   },
   {
     "date": "2026-11-27",
@@ -108,8 +131,39 @@
       ]
     },
     "reviewDate": "2026-12-11",
-    "result": null,
-    "resultNote": null
+    "result": {
+      "window": {
+        "start": "2026-11-27",
+        "end": "2026-12-08",
+        "days": 12,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "impressions": 3,
+      "clicks": 0,
+      "position": 94,
+      "queries": [
+        {
+          "query": "k8s",
+          "impressions": 1
+        },
+        {
+          "query": "k8s是什麼",
+          "impressions": 1
+        },
+        {
+          "query": "kubernetes 是什麼",
+          "impressions": 1
+        }
+      ],
+      "window28d": {
+        "start": "2026-11-11",
+        "end": "2026-12-08",
+        "impressions": 9,
+        "clicks": 0,
+        "position": 58.9
+      }
+    },
+    "resultNote": "改後 12 天 3 曝光 0 點擊、平均排名 94（改前 28 天 7 曝光、排名 15.6）。title 對準後開始出現「k8s是什麼」「kubernetes 是什麼」query，但排名在 80–97，屬於大字的深頁曝光，整體平均排名下滑。2026-12-11 接著補系列內鏈（見當日紀錄）。"
   },
   {
     "date": "2026-11-28",
@@ -463,6 +517,53 @@
     },
     "skipped": "a 類「陳彥彤」→ / 不是站主姓名、曝光 3，不改；b 類 /style/、kubernetes-intro、ohwx-companion、deployment-intro、pollinations、topics、ai-video、deployment-scale、nodeport 在觀察期；可選頁中 purple-problem 有歷史 query、排名 3.5 且主題是前端設計品質，與接案（網站外包）相關度高於 cloudflare-dns。c 類首頁內鏈留待之後",
     "reviewDate": "2026-12-24",
+    "result": null,
+    "resultNote": null
+  },
+  {
+    "date": "2026-12-11",
+    "page": "/blog/k8s/kubernetes-intro/",
+    "url": "https://yanchen.app/blog/k8s/kubernetes-intro/",
+    "type": "c_internalLinks",
+    "targetQuery": "k8s 是什麼 / kubernetes 是什麼",
+    "changes": [
+      {
+        "field": "body（H3 + 表格）",
+        "before": "「學 K8s 真的有那麼難嗎？」段只有因果鏈 code block，全文 k8s 系列外連 1 個 slug（docker-vs-kubernetes）",
+        "after": "因果鏈後新增 H3「因果鏈上每個概念的教學文」：連到八大概念總覽、學習路線圖，加 8 列表格把 Pod／Service／Ingress／ConfigMap／Secret／Volume／Deployment／StatefulSet 各連到對應教學文（k8s 系列外連 1 → 11 個 slug）"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-11",
+        "end": "2026-12-08",
+        "impressions": 9,
+        "clicks": 0,
+        "position": 58.9
+      },
+      "targetQuery28d": [
+        {
+          "query": "k8s",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 81.8
+        },
+        {
+          "query": "k8s是什麼",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 87
+        },
+        {
+          "query": "kubernetes 是什麼",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 97
+        }
+      ]
+    },
+    "skipped": "a 類「陳彥彤」→ / 不是站主姓名（尊上是陳彥辰），不為它改頁；b 類不在觀察期的頁（cloudflare-dns、seo-content-score、topics/mempalace 等）28 天各 ≤2 曝光；kubernetes-intro 觀察期今天到期、為 b 類曝光最多（9）的頁，但排名 58.9 不是 CTR 問題，候選 c.k8sSeries 顯示其 k8s 外連僅 1，故做 c 類系列互鏈。",
+    "reviewDate": "2026-12-25",
     "result": null,
     "resultNote": null
   }
