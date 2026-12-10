@@ -7507,6 +7507,84 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'polish-15-board-games-one-ai-worker-each',
+    title: '一款遊戲一個 AI worker：15 款線上桌遊排隊打磨的實際成本與教訓',
+    metaDescription:
+      '15 款線上桌遊一款開一個 Claude worker 排隊打磨：每款 7.2M 到 22.1M token、合計 220.9M，加追加項目共 301.7M；以及單元測試抓不到、正式站實玩才發現的問題。',
+    excerpt:
+      '2026-12-09 我讓 15 款自己做的線上桌遊排隊打磨，一款開一個新的 Claude worker，前一款驗完才派下一款。15 款合計 220.9M token、平均 14.7M，加上 4 個追加項目共 301.7M——最值錢的發現都來自正式站實玩，不是測試數字。',
+    category: '工程實作',
+    tags: ['Claude Code', 'Orca', 'AI agent', '遊戲開發', 'token 成本', '線上桌遊'],
+    publishDate: '2026-12-10',
+    faqItems: [
+      {
+        q: '一款遊戲打磨一輪大概要多少 token？',
+        a: '這一批 15 款是 7.2M 到 22.1M，平均 14.7M。補大量卡片效果會跳到 29M 以上，那種工作要另開項目。',
+      },
+      {
+        q: '為什麼不平行開 15 個 worker 一次做完？',
+        a: '平行會讓用量額度一次被吃光，撞到上限時所有 worker 一起停。一次一款、每款驗完才往下，出問題只影響一款，下一款開工前也能把上一款的教訓寫進 skill。',
+      },
+      {
+        q: 'worker 回報「完成」就算完成嗎？',
+        a: '不算。協調端要自己驗正式站：首頁 200、線上 bundle 有這次的新字串、連打幾局比對結果，然後才在項目上記 token、打勾、派下一款。',
+      },
+    ],
+    featured: false,
+  },
+  {
+    slug: 'game-development-skill-lessons-checklist',
+    title: '做遊戲的 Claude Code skill 怎麼長：41 行主檔＋111 條有出處的教訓清單',
+    metaDescription:
+      '我做遊戲用的 Claude Code skill 只有兩個檔：41 行 SKILL.md 放 10 步流程，166 行教訓清單分 13 節 111 條、110 條附出處事件；放在哪、怎麼一批一批長出來。',
+    excerpt:
+      '我讓 AI worker 打磨 15 款遊戲時用的 Claude Code skill，只有 41 行的流程主檔和一份 166 行、111 條的教訓清單，110 條附可回查的出處事件。每打磨完一批就萃取教訓、合併同類、拿另一款遊戲演練——12-07 逐一核對 136 個引用，錯 0 個。',
+    category: 'AI 工具',
+    tags: ['Claude Code', 'Claude Code skill', 'SKILL.md', 'Orca', 'AI agent', '遊戲開發'],
+    publishDate: '2026-12-10',
+    faqItems: [
+      {
+        q: '為什麼不把所有教訓直接寫進 SKILL.md？',
+        a: 'SKILL.md 每次觸發都會整份載入。把 166 行的清單塞進去，每次都要付這些 context；分開放，worker 只讀這次會碰到的章節。',
+      },
+      {
+        q: '一條教訓什麼時候可以進清單？',
+        a: '要有紀錄可查：某個項目的某則事件、某個 PR、某次正式站驗收。只是感覺應該這樣的想法不進清單，或標明尚未驗證。',
+      },
+      {
+        q: '清單會不會越長越難用？',
+        a: '會，所以新增前先查同類項、能合併就合併。目前用 13 個章節切開，worker 只挑這次相關的章節讀。',
+      },
+    ],
+    featured: false,
+  },
+  {
+    slug: 'manage-ai-workers-queue-token-budget-handover',
+    title: '我怎麼管 AI worker：排隊、token 預算與 3,000 萬交接規則',
+    metaDescription:
+      '我用 Orca 管 Claude worker 的實際規則：一次只派一個、確認 working 才算開工、token 從對話紀錄重算、單一 worker 到 3,000 萬就交接，以及永恆山谷兩個 worker 接力的實例。',
+    excerpt:
+      '我用 Orca 管做遊戲的 Claude worker：一款一個新 worker 排隊做，token 從對話紀錄重算，單一 worker 到 3,000 萬就交接給新的、不停工。永恆山谷獵人卡由兩個 worker 接力完成，18.8M 做實作、12.3M 上線——規則跟官方不同、範圍和超預算的改動，一律回來問我。',
+    category: '工作流',
+    tags: ['Orca', 'Claude Code', 'AI agent', 'token 預算', 'worker 交接', '工作流'],
+    publishDate: '2026-12-10',
+    faqItems: [
+      {
+        q: '為什麼不讓同一個 worker 一路做完所有遊戲？',
+        a: 'context 會越來越大，每一輪都要重新付前面所有內容的錢。一款一個新 worker，每款都從乾淨的 context 開始，出事也只影響一款。',
+      },
+      {
+        q: '3,000 萬 token 這個上限怎麼來的？',
+        a: '這是我定的單一 worker 上限。這一輪一款遊戲收尾最多用到 22.1M；單一 worker 最多的是永恆山谷補卡片效果那項 29.1M，已經貼近上限，所以超過 20 張卡的效果工作要先拆項目。',
+      },
+      {
+        q: 'worker 自報的 token 為什麼不準？',
+        a: '差異來源沒有逐一追，做法是以重算為準：把對話紀錄裡每則訊息的 input、output、cache 讀寫逐一加總。這一輪自報比重算少 3% 到 9%。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
