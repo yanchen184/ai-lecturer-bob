@@ -7585,6 +7585,40 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'meta-muse-vs-claude-duet',
+    title: 'Meta Muse 跟 Claude Duet 差在哪？兩個 AI agent 同週開放台灣，怎麼選',
+    metaDescription:
+      'Meta Muse 與 Claude Duet 比較：定位、台灣可用性、費用、模型、雲端電腦、付款核准與隱私限制一張表看完，附官方來源與選擇建議。Duet 包在 Claude Pro 以上方案，Muse 偏生活雜事。',
+    excerpt:
+      'Muse 是 Meta 跑在 Muse Spark 上的個人生活 agent，Claude Duet 是 Anthropic 12-10 結束預覽、開放 150 多國的工作型 agent，兩個都給你一台雲端電腦自己開瀏覽器做事。台灣都能用但證據不同：Duet 官方國家清單有 Taiwan、不加價包在 Pro 以上；Muse 進台灣目前只有媒體報導——工作選 Duet，生活跑腿選 Muse。',
+    category: 'AI 工具',
+    tags: ['Claude Duet', 'Meta Muse', 'AI agent', 'Anthropic', 'Meta', '個人 AI 助理'],
+    publishDate: '2026-12-11',
+    faqItems: [
+      {
+        q: 'Claude Duet 要另外付錢嗎？',
+        a: '不用。Pro、Max、Ultra、Team 方案不加價就能用，用量跟方案共用；Free 方案不能用，Enterprise 目前是 private beta。',
+      },
+      {
+        q: 'Muse 在台灣是免費的嗎？',
+        a: 'Meta 官方說 Muse 大部分功能免費，另有訂閱方案。台灣的付費方案價格目前只有第三方整理（Vista 寫 NT$530 和 NT$2,700），請以 App 內顯示為準。',
+      },
+      {
+        q: 'Duet 和 Claude Code 是什麼關係？',
+        a: '是兩個產品。Claude Code 是寫程式用的 agent，Duet 處理日常工作。Duet 可以傳訊息給 Claude Code sessions，判斷動作要不要問你的分類器也以 Claude Code 的 auto mode classifier 為基礎。',
+      },
+      {
+        q: 'Muse 跟 Muse Code 是同一個東西嗎？',
+        a: '不是。Muse 是消費者用的個人 agent；Muse Code 是 Meta 在 2026-08-05 推出 beta 的終端機 coding agent。',
+      },
+      {
+        q: '在歐洲或英國可以用 Duet 嗎？',
+        a: '目前不行。說明中心寫 EEA、英國、瑞士尚未開放。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
