@@ -193,8 +193,32 @@
       "targetQueryNote": "28 天內 GSC 未回傳此頁的 query（匿名化）；此頁歷史上唯一出現的 query 是 2026-05-21「k8s deployment」1 曝光 1 點擊 pos 29"
     },
     "reviewDate": "2026-12-12",
-    "result": null,
-    "resultNote": null
+    "result": {
+      "window": {
+        "start": "2026-11-28",
+        "end": "2026-12-09",
+        "days": 12,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "impressions": 0,
+      "clicks": 0,
+      "position": null,
+      "targetQuery": {
+        "query": "k8s deployment",
+        "impressions": 0,
+        "clicks": 0,
+        "position": null
+      },
+      "window28d": {
+        "start": "2026-11-12",
+        "end": "2026-12-09",
+        "impressions": 2,
+        "clicks": 0,
+        "position": 8,
+        "note": "2 曝光都在改前（11-25、11-26）"
+      }
+    },
+    "resultNote": "改後 12 天（GSC 資料到 12-09）0 曝光 0 點擊（改前 28 天 6 曝光、排名 6.8）；目標 query「k8s deployment」改後無曝光。改後沒有任何曝光，無法判定 title/description 對 CTR 的效果，未見改善。"
   },
   {
     "date": "2026-12-01",
@@ -564,6 +588,45 @@
     },
     "skipped": "a 類「陳彥彤」→ / 不是站主姓名（尊上是陳彥辰），不為它改頁；b 類不在觀察期的頁（cloudflare-dns、seo-content-score、topics/mempalace 等）28 天各 ≤2 曝光；kubernetes-intro 觀察期今天到期、為 b 類曝光最多（9）的頁，但排名 58.9 不是 CTR 問題，候選 c.k8sSeries 顯示其 k8s 外連僅 1，故做 c 類系列互鏈。",
     "reviewDate": "2026-12-25",
+    "result": null,
+    "resultNote": null
+  },
+  {
+    "date": "2026-12-12",
+    "page": "/",
+    "url": "https://yanchen.app/",
+    "type": "a_rank5to20",
+    "targetQuery": "陳彥彤（品牌查詢，站主本名）",
+    "changes": [
+      {
+        "field": "description（meta / og）",
+        "before": "工程師教工程師的 AI 企業內訓與導入顧問。電商核心系統 8 年高併發實戰、…",
+        "after": "陳彥彤（Bob Chen），工程師教工程師的 AI 企業內訓與導入顧問。電商核心系統 8 年高併發實戰、…（其後不變）"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-12",
+        "end": "2026-12-09",
+        "impressions": 34,
+        "clicks": 13,
+        "position": 3.8,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "targetQuery28d": {
+        "query": "陳彥彤",
+        "impressions": 3,
+        "clicks": 0,
+        "position": 7.3,
+        "days": [
+          "2026-11-30 pos 9",
+          "2026-12-03 pos 5",
+          "2026-12-07 pos 8"
+        ]
+      }
+    },
+    "skipped": "title 已以「陳彥彤 YC」開頭、Person JSON-LD name 已是「陳彥彤 Bob Chen」，唯一缺名字的是 meta description，只補這一處；H1 是品牌主張文案不動。b 類其他頁多在觀察期，cloudflare-dns／seo-content-score 等各 ≤2 曝光，優先級低於 a 類。",
+    "reviewDate": "2026-12-26",
     "result": null,
     "resultNote": null
   }
