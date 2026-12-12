@@ -629,5 +629,39 @@
     "reviewDate": "2026-12-26",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-13",
+    "page": "/blog/ai-caught-cloudflare-dns-lying/",
+    "url": "https://yanchen.app/blog/ai-caught-cloudflare-dns-lying/",
+    "type": "b_impressionsNoClicks",
+    "targetQuery": "換 NS 後 1.1.1.1 查到舊的 / DNS 切換有沒有生效（28 天內 GSC 未回傳此頁 query，依文章內容推定的搜尋意圖）",
+    "changes": [
+      {
+        "field": "title/H1",
+        "before": "Cloudflare 1.1.1.1 DNS stale cache 騙了我 30 分鐘：AI 多解析器交叉比對抓到（完整時間軸）",
+        "after": "Cloudflare 換 NS 後 1.1.1.1 還查到舊的？用 4 家 DNS resolver 對驗切換有沒有生效"
+      },
+      {
+        "field": "description",
+        "before": "切完 NS 後 `dig @1.1.1.1` 整整 30 分鐘都跟我說『還沒生效』，差點回 Porkbun 重設 — AI 多打了 8.8.8.8 / 9.9.9.9 / 208.67.222.222 三家對驗才抓到：三家都回新 NS，只有 1.1.1.1 自己 stale cache。本文是 30 分鐘時間軸還原、Cloudflare cache 為什麼那麼激進、多解析器驗證 SOP。",
+        "after": "網域 NS 從 Porkbun 切到 Cloudflare 後，dig @1.1.1.1 連續 30 分鐘回舊 NS，同一時間 8.8.8.8、9.9.9.9、208.67.222.222 三家都已回新 NS——切換其實早就生效，是 1.1.1.1 的快取還沒過期。文內附一次打 4 家 resolver 的 dig 迴圈與判讀規則，以及用 dig +trace、直接問權威 NS 確認的做法。"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-13",
+        "end": "2026-12-10",
+        "impressions": 2,
+        "clicks": 0,
+        "position": 5
+      },
+      "history": "public/gsc-daily 全部歷史：2026-05-25～27 共 5 曝光 1 點擊，2026-11-13 2 曝光 0 點擊（pos 5）",
+      "targetQueryNote": "28 天內 GSC 未回傳此頁 query"
+    },
+    "skipped": "a 類「陳彥彤」→ / 觀察到 12-26；b 類 /style/、kubernetes-intro、ohwx-companion、purple-problem、pollinations、topics、ai-video、deployment-scale 在觀察期；可選頁中 cloudflare-dns 排名 5 最前，舊標題是敘事句、沒有讀者會搜的問題，改成問句對準搜尋意圖。deployment-intro（pos 8）、seo-content-score（pos 10）排名較後；c 類首頁內鏈 10 頁屬版面決策，留待之後。",
+    "reviewDate": "2026-12-27",
+    "result": null,
+    "resultNote": null
   }
 ]

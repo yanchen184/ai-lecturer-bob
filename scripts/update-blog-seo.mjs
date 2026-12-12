@@ -90,6 +90,14 @@ const updates = [
     newExcerpt:
       'AI purple problem 指 LLM 寫的前端幾乎都是紫色漸層、Inter 字體加三欄卡片：Tailwind UI 預設的 indigo-500 大量進入訓練資料，模型再往中位數收斂。文內照 Anthropic 的字體、色彩、動畫、空間四個維度拆解，附可直接貼進 CLAUDE.md、.cursorrules、GPT 自訂指令的 system prompt 範本與自我檢查清單。',
   },
+  {
+    // 2026-12-13 CTR 優化：GSC 2026-11-13～12-10 共 2 曝光 0 點擊，平均排名 5。
+    slug: 'ai-caught-cloudflare-dns-lying',
+    newTitle:
+      'Cloudflare 換 NS 後 1.1.1.1 還查到舊的？用 4 家 DNS resolver 對驗切換有沒有生效',
+    newExcerpt:
+      '網域 NS 從 Porkbun 切到 Cloudflare 後，dig @1.1.1.1 連續 30 分鐘回舊 NS，同一時間 8.8.8.8、9.9.9.9、208.67.222.222 三家都已回新 NS——切換其實早就生效，是 1.1.1.1 的快取還沒過期。文內附一次打 4 家 resolver 的 dig 迴圈與判讀規則，以及用 dig +trace、直接問權威 NS 確認的做法。',
+  },
 ]
 
 // 同 slug 可能有多筆 doc（歷史 addDoc 殘留）。build dedup 只留
