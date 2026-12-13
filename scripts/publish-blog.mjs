@@ -901,9 +901,9 @@ const posts = [
   },
   {
     slug: 'pyjianyingdraft-python-jianying-automation',
-    title: 'pyJianYingDraft 實測：Python 自動剪映的 4 個版本天花板',
+    title: 'pyJianYingDraft 教學：用 Python 批量生成剪映草稿，先看 4 個版本限制',
     excerpt:
-      'pyJianYingDraft 是用 Python 自動生成剪映草稿的開源庫。實測安裝、模板模式與批量導出，並把剪映 6+ 加密、Mac 不能導出等 4 個版本限制一次講清楚。',
+      'pyJianYingDraft 是 3.7k star、Apache-2.0 的開源 Python 庫，pip install 後用程式碼排好剪映時間軸、批量產出草稿。模板模式只吃剪映 5.9 以下、批量導出只在 Windows 的剪映 6 以下能跑、Mac 與 Linux 只能生草稿、Python 3.13 會踩依賴雷——動手前先對好版本。',
     category: '工程實作',
     tags: [
       'pyJianYingDraft',

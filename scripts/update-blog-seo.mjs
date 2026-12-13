@@ -98,6 +98,14 @@ const updates = [
     newExcerpt:
       '網域 NS 從 Porkbun 切到 Cloudflare 後，dig @1.1.1.1 連續 30 分鐘回舊 NS，同一時間 8.8.8.8、9.9.9.9、208.67.222.222 三家都已回新 NS——切換其實早就生效，是 1.1.1.1 的快取還沒過期。文內附一次打 4 家 resolver 的 dig 迴圈與判讀規則，以及用 dig +trace、直接問權威 NS 確認的做法。',
   },
+  {
+    // 2026-12-14 CTR 優化：GSC 2026-09-13～12-11 共 30 曝光 0 點擊，平均排名 5。
+    slug: 'pyjianyingdraft-python-jianying-automation',
+    newTitle:
+      'pyJianYingDraft 教學：用 Python 批量生成剪映草稿，先看 4 個版本限制',
+    newExcerpt:
+      'pyJianYingDraft 是 3.7k star、Apache-2.0 的開源 Python 庫，pip install 後用程式碼排好剪映時間軸、批量產出草稿。模板模式只吃剪映 5.9 以下、批量導出只在 Windows 的剪映 6 以下能跑、Mac 與 Linux 只能生草稿、Python 3.13 會踩依賴雷——動手前先對好版本。',
+  },
 ]
 
 // 同 slug 可能有多筆 doc（歷史 addDoc 殘留）。build dedup 只留
