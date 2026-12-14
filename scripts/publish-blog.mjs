@@ -7679,6 +7679,36 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'geo-seo-claude-ai-search-audit',
+    title: 'geo-seo-claude 教學：用 Claude Code 健檢網站的 AI 搜尋能見度，實測 yanchen.app 拿 58 分',
+    metaDescription:
+      'geo-seo-claude 是 MIT 授權的 Claude Code GEO 健檢 skill（12,302 星）。實測 yanchen.app：AI 爬蟲全放行、綜合 58 分，抓出 sameAs、FAQ schema、sitemap 問題，並說明中文頁面 citability 分數為何偏低。',
+    excerpt:
+      'geo-seo-claude 是 zubair-trabzada 開源的 Claude Code skill 套件（MIT、12,302 星），用 15 個子 skill 加 5 個 subagent 檢查網站能不能被 ChatGPT、Perplexity、Google AI Overviews 找到並引用。拿 yanchen.app 實測綜合 58 分，具體問題清單很有用——但它用空白切字，中文段落的 citability 分數會被嚴重低估。',
+    category: 'AI 工具',
+    tags: ['geo-seo-claude', 'GEO', 'AI 搜尋', 'Claude Code', 'Claude Skills', '結構化資料', 'SEO 健檢'],
+    publishDate: '2026-12-14',
+    faqItems: [
+      {
+        q: 'geo-seo-claude 跟一般 SEO 工具差在哪？',
+        a: '一般 SEO 工具看的是搜尋排名，geo-seo-claude 看的是 AI 生成答案時會不會引用你：AI 爬蟲有沒有被擋、llms.txt、段落能不能被單獨抽出來、實體有沒有在 Wikipedia／Reddit 等平台被提到。技術 SEO 的部分兩者有重疊。',
+      },
+      {
+        q: '中文網站可以用 geo-seo-claude 嗎？',
+        a: '可以，爬蟲、llms.txt、schema、技術檢查都不受語言影響。但 citability_scorer.py 用空白切字，中文段落會被嚴重低估，我的實測中 17 段有 8 段被直接丟掉，這項分數要改用人工或 subagent 判讀。',
+      },
+      {
+        q: '跑健檢會改到我的網站嗎？',
+        a: '不會。腳本只發 GET 請求讀 robots.txt、llms.txt、sitemap 和頁面 HTML。llmstxt 子指令可以產生新的 llms.txt 草稿，但不會自己上傳；要不要換掉，你自己決定。',
+      },
+      {
+        q: 'GEO 分數多少才算好？',
+        a: 'geo-audit skill 的分級是 90 以上 Excellent、75 到 89 Good、60 到 74 Fair、40 到 59 Poor、39 以下 Critical。我的網站 58 分落在 Poor 的上緣，主要被品牌權威 10 分拉低。比總分更值得看的是具體問題清單，例如 sameAs 不完整、FAQ 標記對不上內容，這些都能直接動手修。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
