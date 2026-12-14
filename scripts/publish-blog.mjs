@@ -7649,6 +7649,36 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'voice-builder-claude-skill-writing-voice',
+    title: 'voice-builder 教學：讓 Claude 學你的寫作口吻，6 題訪談加 3 篇樣本產出 voice.md',
+    metaDescription:
+      'voice-builder 是 charlie947/social-media-skills 的 Claude skill（MIT、4,936 星），用 6 題訪談加 3～5 篇樣本產出 about-me.md 與 voice.md。附安裝指令、運作流程、中文使用者要改的三條規則與 CLAUDE.md 引入方式。',
+    excerpt:
+      'voice-builder 是 Charlie Hills 開源的 Claude／Codex skill（MIT、4,936 星），用 6 題訪談加 3～5 篇你寫過的東西，產出記錄你口吻的 about-me.md 和 voice.md。它連「這個口吻從來不做的事」都列成規格，剛好對到 AI 講稿金句像口號的問題——但預設寫英式英文、禁用破折號，中文用之前要先改規則。',
+    category: 'AI 工具',
+    tags: ['voice-builder', 'Claude Code', 'Claude Skills', '寫作風格', 'AI 寫作', '講稿', 'CLAUDE.md'],
+    publishDate: '2026-12-14',
+    faqItems: [
+      {
+        q: 'voice-builder 需要幾篇寫作樣本？',
+        a: '至少 3 篇，最多建議 5 篇。少於 3 篇它會繼續跟你要，因為要找跨樣本的共同模式，不是單篇的怪癖。',
+      },
+      {
+        q: '沒有樣本可以打 use samples 嗎？',
+        a: '可以，但它載入的是作者 Charlie Hills 本人的 3 篇英文 LinkedIn 貼文，SKILL.md 也寫明那是借來的風格。產出的 voice.md 是他的口吻，不是你的。',
+      },
+      {
+        q: 'voice.md 做好之後，Claude 怎麼讀到？',
+        a: '同一套 social-media-skills 的 skill 會自己讀專案根目錄的兩個檔。其他工作流程可以在專案的 CLAUDE.md 寫 @about-me.md 和 @voice.md，用 Claude Code 的 import 語法每次載入。',
+      },
+      {
+        q: '中文寫作可以直接用 voice-builder 嗎？',
+        a: '可以用，但要先處理三條為英文寫的規則：英式英文、禁用破折號、用英文字數計算的上限。尤其中文常用破折號「——」，樣本有用的話要把禁用那條刪掉。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
