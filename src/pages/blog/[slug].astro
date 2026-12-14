@@ -14,6 +14,8 @@ import TerminalCover from '../../components/TerminalCover.astro';
 import { getAllPublishedPosts, type BlogPost } from '../../lib/firestore';
 import { renderMarkdown, inlineKrokiImages, stripManualTableOfContents } from '../../lib/markdown';
 import { withBase } from '../../lib/url';
+import { isSiteOwner, personRef } from '../../lib/site-identity';
+import { renderMissingFaq } from '../../lib/faq-section';
 
 export async function getStaticPaths() {
   const posts = await getAllPublishedPosts();
@@ -31,10 +33,13 @@ interface Props {
 const { post, allPosts } = Astro.props;
 
 const articleContent = stripManualTableOfContents(post.content);
-const { html: rawHtml, toc } = renderMarkdown(articleContent);
+const { html: rawHtml, toc: bodyToc } = renderMarkdown(articleContent);
+// FAQ schema 的題目必須在頁面上看得到：正文沒寫到的題目補成文末段落。
+const faqSection = renderMissingFaq(post.faqItems ?? [], articleContent);
+const toc = faqSection ? [...bodyToc, faqSection.tocItem] : bodyToc;
 // build 時把 Kroki <figure> 改寫成 inline SVG。
 // fetch 失敗會保留 <img> fallback，不會 break build。
-const html = await inlineKrokiImages(rawHtml);
+const html = (await inlineKrokiImages(rawHtml)) + (faqSection?.html ?? '');
 
 // 相關文章：先依 tag 重疊度排序，同類別補齊，最後最新文章填滿到 3 篇
 const related = (() => {
@@ -90,16 +95,10 @@ const blogPostingSchema = {
   url: postUrl,
   datePublished: post.publishDate,
   dateModified: post.updateDate ?? post.publishDate,
-  author: {
-    '@type': 'Person',
-    name: post.author,
-    url: homeUrl,
-  },
-  publisher: {
-    '@type': 'Organization',
-    name: '陳彥彤 YC · AI 顧問',
-    url: homeUrl,
-  },
+  author: isSiteOwner(post.author)
+    ? personRef(Astro.site)
+    : { '@type': 'Person', name: post.author },
+  publisher: personRef(Astro.site),
   mainEntityOfPage: { '@type': 'WebPage', '@id': postUrl },
   keywords: post.tags.join(', '),
   articleSection: post.category,
@@ -141,6 +140,12 @@ const jsonLdSchemas = faqSchema
   canonical={`/blog/${post.slug}`}
   ogImage={post.coverIsExplicit && post.coverImage ? post.coverImage : undefined}
   jsonLd={jsonLdSchemas}
+  article={{
+    publishedTime: post.publishDate,
+    modifiedTime: post.updateDate ?? post.publishDate,
+    section: post.category,
+    tags: post.tags,
+  }}
 >
   <ReadingProgress />
   <NavbarNeub />
@@ -227,6 +232,7 @@ const jsonLdSchemas = faqSchema
                   src={withBase(post.coverImage)}
                   alt={post.title}
                   loading="eager"
+                  fetchpriority="high"
                   decoding="async"
                   class="absolute inset-0 w-full h-full object-cover"
                 />

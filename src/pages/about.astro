@@ -1,0 +1,189 @@
+---
+/**
+ * /about/ — 關於陳彥彤：自介、資歷、作品與聯絡方式。
+ * 全站 Person schema 的 url 與 @id 都指向這頁；本頁只補 ProfilePage 指回同一個 @id。
+ */
+import RootLayout from '../layouts/RootLayout.astro';
+import NavbarNeub from '../components/NavbarNeub.astro';
+import FooterNeub from '../components/FooterNeub.astro';
+import AboutBio from '../components/AboutBio.astro';
+import { portfolio } from '../data/portfolio';
+import { CONTACT_EMAIL } from '../data/services';
+import { getAllPublishedPosts } from '../lib/firestore';
+import { withBase } from '../lib/url';
+import { aboutUrl, personId, PERSON_NAME, PERSON_SAME_AS } from '../lib/site-identity';
+
+const latest = (await getAllPublishedPosts()).slice(0, 5);
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+
+const profilePageJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: aboutUrl(Astro.site),
+  name: `關於${PERSON_NAME}`,
+  inLanguage: 'zh-Hant',
+  mainEntity: { '@id': personId(Astro.site) },
+};
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '首頁', item: `${siteOrigin}${withBase('/')}` },
+    { '@type': 'ListItem', position: 2, name: '關於', item: aboutUrl(Astro.site) },
+  ],
+};
+
+const profiles = [
+  { label: 'GitHub', href: PERSON_SAME_AS[0]! },
+  { label: 'LinkedIn', href: PERSON_SAME_AS[1]! },
+  { label: 'Email', href: `mailto:${CONTACT_EMAIL}` },
+  { label: 'RSS', href: withBase('/rss.xml') },
+];
+
+const linkFor = (href: string) => (/^https?:\/\//.test(href) ? href : withBase(href));
+const isExternal = (href: string) => /^https?:\/\//.test(href);
+---
+
+<RootLayout
+  title="關於陳彥彤 Bob Chen｜AI 企業內訓講師・Java 後端工程師"
+  description="陳彥彤（YC / Bob Chen）：Java 後端 8 年、AI 工程師 2 年，全國勞工聯合總工會 K8s 實務班專任講師。企業內訓主題涵蓋 Claude Code、AI Agent、Kubernetes、Java 高併發。"
+  canonical="/about/"
+  jsonLd={[profilePageJsonLd, breadcrumbJsonLd]}
+>
+  <NavbarNeub />
+
+  <main class="font-sans text-[#0a0a0a]">
+    <section class="px-6 md:px-10 py-16 border-b-[3px] border-black bg-[var(--color-panel)]">
+      <div class="max-w-6xl mx-auto grid gap-12 lg:grid-cols-[1fr_2fr] items-start">
+        <div>
+          <div class="eyebrow mb-4">about me</div>
+          <h1 class="text-4xl md:text-5xl font-black tracking-tight leading-tight">關於陳彥彤</h1>
+          <div class="mt-6 inline-block bg-[var(--color-neub-yellow)] border-2 border-black px-3 py-1 text-sm font-bold">
+            陳彥彤 · Bob Chen · YC
+          </div>
+          <div class="mt-8 shadow-hard-lg border-2 border-black bg-[var(--color-panel)] p-2 max-w-[260px]">
+            <img
+              src={withBase('/images/character/yc-illustration.webp')}
+              alt="陳彥彤 YC 手繪插畫：白髮、黑色圍巾，豎起食指微笑"
+              width="640"
+              height="921"
+              class="block w-full h-auto"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+        </div>
+
+        <AboutBio />
+      </div>
+    </section>
+
+    <section class="px-6 md:px-10 py-16 border-b-[3px] border-black">
+      <div class="max-w-6xl mx-auto grid gap-10 md:grid-cols-[2fr_1fr] items-start">
+        <div>
+          <div class="eyebrow mb-4">credentials</div>
+          <h2 class="text-3xl font-black tracking-tight mb-6">資歷與證照</h2>
+          <ul class="space-y-3 text-base leading-relaxed">
+            <li>全國勞工聯合總工會（職訓局）115 年度產業人才投資方案「Kubernetes 入門到叢集管理員實務班」專任講師</li>
+            <li>Microsoft Azure AZ-900 認證</li>
+            <li>企業內訓 10-50 場：企業內部 AI 概論、Claude Code、AI Agent、Docker、Kubernetes、Java 高併發</li>
+            <li>電商核心系統 Java 後端 8 年；近兩年主導與醫院合作的 AI 看診輔助平台</li>
+          </ul>
+        </div>
+        <a
+          href={withBase('/images/credentials/k8s-instructor-appointment.webp')}
+          target="_blank"
+          rel="noopener"
+          class="group block shadow-hard-lg lift border-2 border-black bg-[var(--color-panel)] p-3 max-w-[260px]"
+        >
+          <img
+            src={withBase('/images/credentials/k8s-instructor-appointment.webp')}
+            alt="全國勞工聯合總工會聘書：聘陳彥彤為 115 年度產業人才投資方案 Kubernetes 入門到叢集管理員實務班專任講師"
+            width="900"
+            height="1274"
+            class="block w-full h-auto border border-[var(--color-hairline)]"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="mt-2 text-[11px] font-mono text-[var(--color-ink-60)] group-hover:text-[var(--color-ink)]">
+            講師聘書 · 點開看原件 →
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="px-6 md:px-10 py-16 border-b-[3px] border-black bg-[var(--color-paper)]">
+      <div class="max-w-6xl mx-auto">
+        <div class="eyebrow mb-4">portfolio</div>
+        <h2 class="text-3xl font-black tracking-tight mb-8">作品與教材</h2>
+        <div class="grid gap-6 md:grid-cols-2">
+          {
+            portfolio.map((p) => (
+              <a
+                href={linkFor(p.link)}
+                target={isExternal(p.link) ? '_blank' : undefined}
+                rel={isExternal(p.link) ? 'noopener' : undefined}
+                class="block shadow-hard lift border-2 border-black bg-[var(--color-panel)] p-5"
+              >
+                <h3 class="text-xl font-black leading-tight">{p.title}</h3>
+                <div class="text-xs font-mono text-[var(--color-ink-60)] mt-1 mb-3 uppercase tracking-wider">{p.subtitle}</div>
+                <p class="text-sm leading-relaxed text-[var(--color-ink-60)]">{p.body}</p>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 md:px-10 py-16 border-b-[3px] border-black">
+      <div class="max-w-6xl mx-auto grid gap-10 md:grid-cols-2">
+        <div>
+          <div class="eyebrow mb-4">writing</div>
+          <h2 class="text-3xl font-black tracking-tight mb-6">最新文章</h2>
+          <ul class="space-y-3">
+            {
+              latest.map((post) => (
+                <li>
+                  <a href={withBase(`/blog/${post.slug}`)} class="font-bold underline hover:bg-[var(--color-neub-yellow)]">
+                    {post.title}
+                  </a>
+                  <time class="block text-xs font-mono text-[var(--color-ink-60)]" datetime={post.publishDate}>
+                    {post.publishDate}
+                  </time>
+                </li>
+              ))
+            }
+          </ul>
+          <a href={withBase('/blog')} class="inline-block mt-6 font-mono text-sm underline">全部文章 →</a>
+        </div>
+        <div>
+          <div class="eyebrow mb-4">contact</div>
+          <h2 class="text-3xl font-black tracking-tight mb-6">找到我</h2>
+          <p class="mb-5 leading-relaxed">
+            企業內訓與 AI 導入顧問的方案、流程與報價方式寫在
+            <a href={withBase('/services')} class="font-bold underline hover:bg-[var(--color-neub-yellow)]">顧問服務與內訓</a>。
+          </p>
+          <ul class="flex flex-wrap gap-3 font-mono text-sm">
+            {
+              profiles.map((p) => (
+                <li>
+                  <a
+                    href={p.href}
+                    target={isExternal(p.href) ? '_blank' : undefined}
+                    rel={isExternal(p.href) ? 'noopener me' : undefined}
+                    class="inline-block border-2 border-black px-3 py-1.5 hover:bg-[var(--color-neub-yellow)]"
+                  >
+                    {p.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <FooterNeub />
+</RootLayout>

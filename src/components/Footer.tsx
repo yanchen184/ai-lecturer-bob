@@ -4,7 +4,7 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
-    { label: '關於我', href: '/#about' },
+    { label: '關於我', href: '/about/' },
     { label: '課程服務', href: '/#courses' },
     { label: '作品集', href: '/#portfolio' },
     { label: '部落格', to: '/blog' },

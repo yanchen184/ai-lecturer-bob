@@ -84,6 +84,15 @@ const slugify = (text: string): string =>
     .replace(/\s+/g, '-')
     .replace(/[^\p{L}\p{N}-]/gu, '');
 
+/** 正文的 `# ` 一級標題降成 `## `：頁面標題已是唯一的 h1。 */
+const demoteH1 = (line: string): string => line.replace(/^# (?=\S)/, '## ');
+
+/** 拆出 `標題 {#自訂錨點}` 的自訂 id；沒寫就回傳 undefined。 */
+const splitHeadingId = (raw: string): { text: string; id?: string } => {
+  const m = /^(.*?)\s*\{#([^}\s]+)\}\s*$/.exec(raw);
+  return m ? { text: m[1], id: m[2] } : { text: raw };
+};
+
 const escapeHtml = (s: string): string =>
   s
     .replace(/&/g, '&amp;')
@@ -164,12 +173,13 @@ function extractToc(content: string): TocItem[] {
   const items: TocItem[] = [];
   const used = new Set<string>();
   // 先移除 fenced code block,否則範例 markdown 裡的 `## Goal` 會被收進側邊 TOC。
-  const withoutCode = scanFences(content, () => '', (line) => line);
+  const withoutCode = scanFences(content, () => '', demoteH1);
   const regex = /^## (.+)$/gm;
   let m: RegExpExecArray | null;
   while ((m = regex.exec(withoutCode)) !== null) {
-    const text = m[1].trim();
-    let id = slugify(text) || `heading-${items.length}`;
+    const heading = splitHeadingId(m[1].trim());
+    const text = heading.text;
+    let id = heading.id ?? (slugify(text) || `heading-${items.length}`);
     let unique = id;
     let n = 1;
     while (used.has(unique)) {
@@ -188,8 +198,8 @@ export function renderMarkdown(source: string): RenderedMarkdown {
   const content = source.replace(/\r\n?/g, '\n');
   const toc = extractToc(content);
   const tocIds = new Set<string>();
-  const resolveId = (text: string): string => {
-    let id = slugify(text) || `heading-${tocIds.size}`;
+  const resolveId = (text: string, explicitId?: string): string => {
+    let id = explicitId ?? (slugify(text) || `heading-${tocIds.size}`);
     let unique = id;
     let n = 1;
     while (tocIds.has(unique)) {
@@ -244,7 +254,7 @@ export function renderMarkdown(source: string): RenderedMarkdown {
   let html = scanFences(
     content,
     (lang, filename, body) => stash(renderFence(lang, filename, body)),
-    (line) => line
+    demoteH1
   );
 
 
@@ -374,11 +384,15 @@ export function renderMarkdown(source: string): RenderedMarkdown {
     s.replace(/\u0000INLINECODE(\d+)\u0000/g, (_m, n: string) => inlineRaw[Number(n)]);
 
   html = html
-    .replace(/^## (.+)$/gm, (_m, title: string) => {
-      const id = resolveId(rawText(title.trim()));
+    .replace(/^## (.+)$/gm, (_m, raw: string) => {
+      const { text: title, id: explicitId } = splitHeadingId(raw.trim());
+      const id = resolveId(rawText(title.trim()), explicitId);
       return `<h2 id="${id}">${title}</h2>`;
     })
-    .replace(/^### (.+)$/gm, '<h3>$1</h3>')
+    .replace(/^### (.+)$/gm, (_m, raw: string) => {
+      const { text: title, id } = splitHeadingId(raw.trim());
+      return id ? `<h3 id="${id}">${title}</h3>` : `<h3>${title}</h3>`;
+    })
     .replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_m, alt: string, url: string) => {
       const isLocalRaster = /^\/?[^:]+\.(png|jpe?g)$/i.test(url);
       const isSvg = /\.svg(\?|$)/i.test(url);

@@ -27,6 +27,7 @@ import {
 import { buildSeriesGroups } from '../../lib/series';
 import { getAllK8sLessons, groupMeta, type K8sLesson } from '../../lib/k8s';
 import { withBase } from '../../lib/url';
+import { isSiteOwner, personRef } from '../../lib/site-identity';
 
 const posts = await getAllPublishedPosts();
 const viewsMap = await getViewsMap();
@@ -69,7 +70,7 @@ const jsonLd = {
     headline: p.title,
     url: absoluteUrl(`/blog/${p.slug}`),
     datePublished: p.publishDate,
-    author: { '@type': 'Person', name: p.author },
+    author: isSiteOwner(p.author) ? personRef(Astro.site) : { '@type': 'Person', name: p.author },
   })),
 };
 ---

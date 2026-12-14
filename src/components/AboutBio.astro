@@ -1,0 +1,42 @@
+---
+/** 自介本文與四格重點：首頁 #about 與 /about/ 共用。 */
+---
+
+<div class="space-y-5 text-base md:text-lg leading-relaxed text-[var(--color-ink)]">
+  <p>
+    <strong>Java 後端 8 年、AI 工程師 2 年。</strong>
+    出身<strong>電商核心系統</strong>——雙 11 級流量、跨境訂單、跨團隊整合、線上事故處理。
+    主責架構設計、穩定性工程、Java 高併發實戰。
+  </p>
+  <p>
+    近兩年主導<strong>跟醫院合作的 AI 看診輔助平台</strong>從零到上線——6 個 repo 的微服務體系，
+    涵蓋臨床端工作台、民眾端 LIFF、醫院系統介接、AI 服務（OCR + 去敏 + 自研 Multi-Agent + RAG）。
+    <strong>要過資安、要接 SSO、要評估 token 成本、要監控品質、要長期維運。</strong>
+    這些不是 demo——是真的在跑、真的要對 PM 解釋為什麼預算超標的系統。
+  </p>
+  <p>
+    另一條線是<strong>教學</strong>：<strong>全國勞工聯合總工會（職訓局） K8s 實務班專任講師</strong>（Kubernetes 入門到叢集管理員實務班）、
+    企業內訓 10-50 場（<strong>企業內部 AI 概論、Claude Code、AI Agent、Docker、Kubernetes、Java 高併發</strong>），
+    教材全部公開在 Blog 跟 GitHub，學員下課可以直接 clone 回家繼續看。
+  </p>
+  <p class="text-base text-[var(--color-ink-60)] italic border-l-4 border-[var(--color-neub-yellow)] pl-4">
+    我不是「以前是工程師現在轉講師」——我是<strong>邊做 production 邊教書的工程師</strong>。
+    今天卡的 bug，下個月變成內訓現場的真實 case。
+  </p>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3 pt-4">
+    {
+      [
+        { title: 'AI 落地', desc: 'Multi-Agent · RAG · OCR' },
+        { title: '電商高併發', desc: 'Java · Spring Boot 8 年' },
+        { title: 'K8s 講師', desc: '職訓局實務班' },
+        { title: '企業內訓', desc: 'AI 概論 · 10-50 場' },
+      ].map((i) => (
+        <div class="border-2 border-black bg-[var(--color-sink)] p-3">
+          <div class="font-black text-sm">{i.title}</div>
+          <div class="text-xs text-[var(--color-ink-60)] mt-1">{i.desc}</div>
+        </div>
+      ))
+    }
+  </div>
+</div>

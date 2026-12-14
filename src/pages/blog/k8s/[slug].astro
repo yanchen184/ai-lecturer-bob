@@ -19,6 +19,7 @@ import {
 } from '../../../lib/k8s';
 import { renderMarkdown, inlineKrokiImages } from '../../../lib/markdown';
 import { withBase } from '../../../lib/url';
+import { personRef } from '../../../lib/site-identity';
 
 export async function getStaticPaths() {
   const lessons = getAllK8sLessons();
@@ -54,12 +55,8 @@ const blogPostingSchema = {
   url: lessonUrl,
   datePublished: lesson.publishDate,
   dateModified: lesson.updateDate ?? lesson.publishDate,
-  author: { '@type': 'Person', name: '陳彥彤', url: homeUrl },
-  publisher: {
-    '@type': 'Organization',
-    name: 'AI 講師陳彥彤YC',
-    url: homeUrl,
-  },
+  author: personRef(Astro.site),
+  publisher: personRef(Astro.site),
   mainEntityOfPage: { '@type': 'WebPage', '@id': lessonUrl },
   keywords: lesson.tags.join(', '),
   articleSection: `Kubernetes - ${group.label}`,
@@ -84,6 +81,12 @@ const breadcrumbSchema = {
   description={lesson.excerpt}
   canonical={`/blog/k8s/${lesson.slug}`}
   jsonLd={[blogPostingSchema, breadcrumbSchema]}
+  article={{
+    publishedTime: lesson.publishDate,
+    modifiedTime: lesson.updateDate ?? lesson.publishDate,
+    section: 'Kubernetes',
+    tags: lesson.tags,
+  }}
 >
   <ReadingProgress />
   <NavbarNeub />

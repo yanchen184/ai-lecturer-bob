@@ -8,6 +8,7 @@ import RootLayout from '../layouts/RootLayout.astro';
 import NavbarNeub from '../components/NavbarNeub.astro';
 import FooterNeub from '../components/FooterNeub.astro';
 import { withBase } from '../lib/url';
+import { personRef } from '../lib/site-identity';
 import {
   courses,
   faqs,
@@ -83,12 +84,7 @@ const serviceJsonLd = {
   '@type': 'Service',
   name: 'AI 企業內訓與導入顧問',
   serviceType: 'AI 企業內訓 / AI 導入顧問 / Claude Code 內訓 / Kubernetes 內訓',
-  provider: {
-    '@type': 'Person',
-    name: '陳彥彤 Bob Chen',
-    url: 'https://yanchen.app/',
-    jobTitle: 'AI 講師 · 資深後端工程師',
-  },
+  provider: personRef(Astro.site),
   areaServed: { '@type': 'Country', name: 'Taiwan' },
   availableChannel: {
     '@type': 'ServiceChannel',

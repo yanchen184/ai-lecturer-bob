@@ -36,6 +36,10 @@ jobs:
           KROKI_MERMAID_HOST: kroki-mermaid
     steps:
       - uses: actions/checkout@v4
+        with:
+          # sitemap lastmod 用 git log 取頁面原始檔的最後 commit 日期，需要完整歷史
+          fetch-depth: 0
+          filter: blob:none
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
