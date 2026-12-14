@@ -7709,6 +7709,36 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'balanced-claude-skill-anti-sycophancy',
+    title: 'balanced skill 實測：要 Claude 別附和你，tldr、steelman、decision 模式差在哪',
+    metaDescription:
+      'balanced 是 MIT 授權的 Claude Code 反諂媚 skill（423 星），用肯定、挑戰、擴展、收斂四步與 6 種模式，讓 Claude 不附和並標出信心。實測同一題 5 次執行，比較 tldr、steelman、decision 輸出與引用可信度。',
+    excerpt:
+      'balanced 是 Gleb Kalinin 寫的 MIT 開源 skill（423 星），用「肯定、挑戰、擴展、收斂」四步與 6 種模式，讓 Claude 不附和、每個判斷都附理由和信心。我拿同一題實測 5 次：不帶 skill 的 Claude 也會反駁，差別在固定結構與信心標註——但引用全來自模型記憶，寫進文章前要自己查證。',
+    category: 'AI 工具',
+    tags: ['balanced', 'Claude Code', 'Claude Skills', '諂媚', 'AI 對話', 'steelman', '決策'],
+    publishDate: '2026-12-14',
+    faqItems: [
+      {
+        q: 'balanced 是官方的 Claude 功能嗎？',
+        a: '不是。它是 Gleb Kalinin 寫的開源 skill，放在 glebis/claude-skills，MIT 授權。裝進 Claude Code 之後用 `/balanced` 呼叫。',
+      },
+      {
+        q: 'balanced 會讓 Claude 每次都反對我嗎？',
+        a: '不會。SKILL.md 第一條 meta-rule 是「不奉承，也不刻意悲觀」，full 模式的第一步就是指出你說法裡站得住的部分。steelman 模式甚至會先替你的說法補上更強的理由。',
+      },
+      {
+        q: 'balanced 引用的論文和數字可以直接用嗎？',
+        a: '不建議。我這次 5 次執行都沒有上網查，引用全部來自模型記憶。我查證的 3 項都對，但另外 2 項我查不到或沒查，寫進文章或報告前要自己核對原始來源。',
+      },
+      {
+        q: 'tldr 和 decision 要怎麼選？',
+        a: 'tldr 適合還在想的階段，只給一個行動。decision 適合已經有幾個選項、要決定選哪個，會給一張取捨表、推薦選項、信心，以及什麼證據會讓它改判。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
