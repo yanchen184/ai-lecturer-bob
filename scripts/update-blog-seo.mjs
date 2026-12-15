@@ -106,6 +106,13 @@ const updates = [
     newExcerpt:
       'pyJianYingDraft 是 3.7k star、Apache-2.0 的開源 Python 庫，pip install 後用程式碼排好剪映時間軸、批量產出草稿。模板模式只吃剪映 5.9 以下、批量導出只在 Windows 的剪映 6 以下能跑、Mac 與 Linux 只能生草稿、Python 3.13 會踩依賴雷——動手前先對好版本。',
   },
+  {
+    slug: 'ollama-cloud-hermes-langchain',
+    newTitle:
+      'Ollama Cloud 教學：免費跑 Gemma4 31B、接 hermes-agent 與 LangChain，不用 GPU',
+    newExcerpt:
+      'Ollama Cloud 是 Ollama 官方的雲端推理服務：同一支 ollama CLI 與 API，模型在雲端跑、本機不需要 GPU，Free 方案 0 元，有 5 小時 session 額度與每週上限。我實測 gemma4:31b-cloud，hermes-agent 去掉 .env 註解填 key 就切過去，LangChain 既有專案用 ChatOpenAI 只改 base_url 與 api_key 兩欄。',
+  },
 ]
 
 // 同 slug 可能有多筆 doc（歷史 addDoc 殘留）。build dedup 只留

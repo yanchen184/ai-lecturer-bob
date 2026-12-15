@@ -266,8 +266,62 @@
       "note": "只改 roadmap 頁本身；kubernetes-intro／deployment-intro／nodeport 仍在 14 天觀察期，未動其內容，但其 inbound 增加，回看時需一併考量"
     },
     "reviewDate": "2026-12-15",
-    "result": null,
-    "resultNote": null
+    "result": {
+      "window": {
+        "start": "2026-12-01",
+        "end": "2026-12-13",
+        "days": 13,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "impressions": 0,
+      "clicks": 0,
+      "position": null,
+      "targetQuery": {
+        "query": "k8s",
+        "impressions": 0,
+        "clicks": 0,
+        "position": null
+      },
+      "window28d": {
+        "start": "2026-11-16",
+        "end": "2026-12-13",
+        "impressions": 0,
+        "clicks": 0,
+        "position": null
+      },
+      "linkedTargetsAfter": [
+        {
+          "page": "/blog/k8s/kubernetes-intro/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 94,
+          "queries": [
+            "k8s",
+            "k8s是什麼",
+            "kubernetes 是什麼"
+          ]
+        },
+        {
+          "page": "/blog/k8s/deployment-intro/",
+          "impressions": 0,
+          "clicks": 0,
+          "position": null
+        },
+        {
+          "page": "/blog/k8s/deployment-scale/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 8
+        },
+        {
+          "page": "/blog/k8s/nodeport-three-services/",
+          "impressions": 0,
+          "clicks": 0,
+          "position": null
+        }
+      ]
+    },
+    "resultNote": "roadmap 頁改後 13 天（GSC 資料到 12-13）與改前一樣 0 曝光 0 點擊；目標 query「k8s」只出現在 kubernetes-intro（1 曝光、排名 98）。被連到的頁沒有變好：kubernetes-intro 改後 3 曝光、排名 94（改前 28 天 8 曝光、排名 32.8），deployment-intro 0 曝光（改前 4），deployment-scale 1 曝光、排名 8（改前 2）。這筆內鏈改動沒有可見效果；kubernetes-intro 12-11 又改過內文，之後的變化不能歸給這筆。"
   },
   {
     "date": "2026-12-02",
@@ -303,8 +357,32 @@
       "targetQueryNote": "28 天內 GSC 未回傳此頁 query（匿名化）；改動理由是舊 description 只列 3 個主題，頁面實際有 7 個（新增的 claude-code、claude-code-skills、hermes-agent、ai-video 未出現在 snippet）"
     },
     "reviewDate": "2026-12-16",
-    "result": null,
-    "resultNote": null
+    "result": {
+      "window": {
+        "start": "2026-12-02",
+        "end": "2026-12-13",
+        "days": 12,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "impressions": 0,
+      "clicks": 0,
+      "position": null,
+      "targetQuery": {
+        "query": "（GSC 未回傳此頁 query）",
+        "impressions": 0,
+        "clicks": 0,
+        "position": null
+      },
+      "window28d": {
+        "start": "2026-11-16",
+        "end": "2026-12-13",
+        "impressions": 2,
+        "clicks": 0,
+        "position": 5,
+        "note": "2 曝光都在改前（11-25、11-26）"
+      }
+    },
+    "resultNote": "改後 12 天（GSC 資料到 12-13）0 曝光 0 點擊（改前 28 天 4 曝光、排名 5）。改後沒有曝光，無法判定新 title/description 對 CTR 的效果；全站同期曝光也少（候選檔 28 天全站 89 曝光）。"
   },
   {
     "date": "2026-12-03",
@@ -710,6 +788,55 @@
     "skipped": "a 類「陳彥彤」→ / 觀察到 12-26；c 類首頁內鏈要改首頁，首頁同樣觀察到 12-26，不動；b 類 /style/、kubernetes-intro、ohwx-companion、purple-problem、pollinations、topics、ai-video、deployment-scale 在觀察期；deployment-intro 11-28 改過、12-12 回看改後 0 曝光，再改無依據；seo-content-score（全期 6 曝光）、topics/mempalace（3）、karpathy-llm-wiki（近 90 天 1）、ollama-cloud-hermes-langchain（90 天 7）樣本都小。pyjianyingdraft 90 天 30 曝光、平均排名 5、0 點擊，是不在觀察期的頁中 CTR 問題最明確的；舊 title 用「天花板」比喻，沒有讀者會搜的「教學」「批量生成剪映草稿」，所以把這些詞補進 title。",
     "finding": "線上 H2 與目錄出現字面「{#pyjianyingdraft-是什麼}」等 anchor 語法（markdown.ts 不解析 {#id}），屬 e 類渲染問題，本次只改 title/description，未動內文",
     "reviewDate": "2026-12-28",
+    "result": null,
+    "resultNote": null
+  },
+  {
+    "date": "2026-12-16",
+    "page": "/blog/ollama-cloud-hermes-langchain/",
+    "url": "https://yanchen.app/blog/ollama-cloud-hermes-langchain/",
+    "type": "b_impressionsNoClicks",
+    "targetQuery": "ollama cloud / ollama cloud 免費 / ollama cloud langchain（GSC 歷史未回傳此頁 query，依頁面主題與 tags 推定）",
+    "changes": [
+      {
+        "field": "title/H1",
+        "before": "Ollama Cloud 接到 hermes-agent 跟 LangChain:免費跑 Gemma4 31B 不用 GPU 完整指南",
+        "after": "Ollama Cloud 教學：免費跑 Gemma4 31B、接 hermes-agent 與 LangChain，不用 GPU"
+      },
+      {
+        "field": "description",
+        "before": "5 分鐘前在我 Mac 上 `ollama run gemma4:31b-cloud` 真的回我訊息——本機完全沒吃 GPU,模型在 Ollama 雲端跑、token 從終端機流出來。然後我發現 hermes-agent 的 .env 半年前就把 Ollama Cloud 預埋好了…（333 字）",
+        "after": "Ollama Cloud 是 Ollama 官方的雲端推理服務：同一支 ollama CLI 與 API，模型在雲端跑、本機不需要 GPU，Free 方案 0 元，有 5 小時 session 額度與每週上限。我實測 gemma4:31b-cloud，hermes-agent 去掉 .env 註解填 key 就切過去，LangChain 既有專案用 ChatOpenAI 只改 base_url 與 api_key 兩欄。"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-16",
+        "end": "2026-12-13",
+        "impressions": 1,
+        "clicks": 0,
+        "position": 9
+      },
+      "window90d": {
+        "start": "2026-09-15",
+        "end": "2026-12-13",
+        "impressions": 2,
+        "clicks": 0,
+        "position": 9,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "allTime": {
+        "start": "2026-03-24",
+        "end": "2026-12-13",
+        "impressions": 26,
+        "clicks": 0,
+        "position": 7.6,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "targetQueryNote": "public/gsc-daily 全部歷史未回傳此頁任何 query（匿名化）"
+    },
+    "skipped": "a 類只有「陳彥彤」→ /，首頁觀察到 12-26；b 類 /style/、kubernetes-intro、ohwx-companion、purple-problem、pollinations、ai-video、deployment-scale、pyjianyingdraft 在觀察期，/blog/topics/ 今天才回看完，不接著改；deployment-intro、nodeport 改過且回看改後 0 曝光，再改無依據；seo-content-score（全期 6 曝光）、topics/mempalace（3）樣本小；claude-code-ultrawork 全期 33 曝光 4 點擊，已有點擊。ollama-cloud-hermes-langchain 全期 26 曝光、平均排名 7.6、0 點擊，是不在觀察期的頁中 CTR 問題最明確的；舊 description 是 333 字的敘事開場，前段沒有說明 Ollama Cloud 是什麼、免不免費，還帶反引號。c 類首頁內鏈要動首頁（觀察期），d 類「k8s」需求已有 kubernetes-intro（觀察期），e 類無。",
+    "reviewDate": "2026-12-30",
     "result": null,
     "resultNote": null
   }
