@@ -421,8 +421,32 @@
     },
     "skipped": "b 類 kubernetes-intro／deployment-intro／nodeport／topics 在觀察期；k8s-learning-roadmap 12-01 改過；ohwx-companion 2026-07-07 已做過 musubi-tuner 標題優化，本次不動",
     "reviewDate": "2026-12-17",
-    "result": null,
-    "resultNote": null
+    "result": {
+      "window": {
+        "start": "2026-12-03",
+        "end": "2026-12-14",
+        "days": 12,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "targetQuery": {
+        "query": "（GSC 未回傳此頁 query）",
+        "impressions": 0,
+        "clicks": 0,
+        "position": null
+      },
+      "window28d": {
+        "start": "2026-11-17",
+        "end": "2026-12-14",
+        "impressions": 2,
+        "clicks": 0,
+        "position": 4.5,
+        "note": "11-17 改前 1 曝光（pos 2）、12-06 改後 1 曝光（pos 7）"
+      }
+    },
+    "resultNote": "改後 12 天（GSC 資料到 12-14）1 曝光 0 點擊、排名 7（改前 28 天 2 曝光 0 點擊、排名 2.5；改前 91 天 27 曝光 0 點擊、排名 4.6）。改後曝光太少，無法判定新 title/description 對 CTR 的效果，未見改善。"
   },
   {
     "date": "2026-12-04",
@@ -837,6 +861,44 @@
     },
     "skipped": "a 類只有「陳彥彤」→ /，首頁觀察到 12-26；b 類 /style/、kubernetes-intro、ohwx-companion、purple-problem、pollinations、ai-video、deployment-scale、pyjianyingdraft 在觀察期，/blog/topics/ 今天才回看完，不接著改；deployment-intro、nodeport 改過且回看改後 0 曝光，再改無依據；seo-content-score（全期 6 曝光）、topics/mempalace（3）樣本小；claude-code-ultrawork 全期 33 曝光 4 點擊，已有點擊。ollama-cloud-hermes-langchain 全期 26 曝光、平均排名 7.6、0 點擊，是不在觀察期的頁中 CTR 問題最明確的；舊 description 是 333 字的敘事開場，前段沒有說明 Ollama Cloud 是什麼、免不免費，還帶反引號。c 類首頁內鏈要動首頁（觀察期），d 類「k8s」需求已有 kubernetes-intro（觀察期），e 類無。",
     "reviewDate": "2026-12-30",
+    "result": null,
+    "resultNote": null
+  },
+  {
+    "date": "2026-12-17",
+    "page": "/blog/topics/mempalace/",
+    "url": "https://yanchen.app/blog/topics/mempalace/",
+    "type": "b_impressionsNoClicks",
+    "targetQuery": "MemPalace 教學 / MemPalace 是什麼（GSC query 匿名化，依頁面主題推定）",
+    "changes": [
+      {
+        "field": "title",
+        "before": "MemPalace 知識管理工具完整教學 — 安裝、踩坑、claude -p proxy",
+        "after": "MemPalace 教學：AI Agent 長期記憶系統安裝、修復與省錢設定"
+      },
+      {
+        "field": "description",
+        "before": "MemPalace 是 AI agent 用的長期記憶系統，用 chromadb + sqlite 存知識、用 LLM 自動壓縮。本頁集合安裝、3.3.5 救援、HNSW quarantine 機制、claude -p HTTP proxy 省 API 錢的完整教學。",
+        "after": "MemPalace 是給 Claude Code 等 AI agent 用的長期記憶系統：chromadb 做語意搜尋、sqlite 存原始資料，跨 session 找回討論過的內容。本頁整理安裝、MCP 整合、壞索引修復，與用 claude -p 走訂閱省 API 費的做法。"
+      },
+      {
+        "field": "H1",
+        "before": "MemPalace 完整指南：AI Agent 長期記憶系統實戰",
+        "after": "MemPalace 教學：AI Agent 長期記憶系統實戰"
+      }
+    ],
+    "baseline": {
+      "window28d": {
+        "start": "2026-11-17",
+        "end": "2026-12-14",
+        "impressions": 2,
+        "clicks": 0,
+        "position": 7
+      },
+      "targetQueryNote": "28 天內 GSC 未回傳此頁 query（匿名化）；全期只有 3 曝光 0 點擊。改動理由：舊 title 以「claude -p proxy」術語收尾、description 用「3.3.5 救援」「HNSW quarantine」版本號與內部名詞，沒回答 MemPalace 是什麼；新版 title 開頭放「MemPalace 教學」、description 第一句先說明用途。內容在 src/lib/topics.ts，不經 Firestore。"
+    },
+    "skipped": "b 類 /style/、kubernetes-intro、ohwx-companion、ai-frontend-purple-problem-explained、pollinations、topics/ai-video、deployment-scale、pyjianyingdraft 在觀察期；a 類「陳彥彤」/ 在觀察期（12-26）；deployment-intro（11-28 改過，回看改後 0 曝光）與 /blog/topics/（12-02 改過）剛回看完不再連改；seo-content-score 只存在 Firestore、不在 scripts/publish-blog.mjs entry 內，改它需繞過唯一發布入口，本次不動；d 類只有 k8s 相關 query，已有 kubernetes-intro 承接（排名 58.9），不寫草稿。",
+    "reviewDate": "2026-12-31",
     "result": null,
     "resultNote": null
   }

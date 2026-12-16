@@ -129,10 +129,10 @@ export const topics: TopicConfig[] = [
   {
     slug: 'mempalace',
     title: 'MemPalace 完整指南',
-    metaTitle: 'MemPalace 知識管理工具完整教學 — 安裝、踩坑、claude -p proxy',
+    metaTitle: 'MemPalace 教學：AI Agent 長期記憶系統安裝、修復與省錢設定',
     metaDescription:
-      'MemPalace 是 AI agent 用的長期記憶系統，用 chromadb + sqlite 存知識、用 LLM 自動壓縮。本頁集合安裝、3.3.5 救援、HNSW quarantine 機制、claude -p HTTP proxy 省 API 錢的完整教學。',
-    h1: 'MemPalace 完整指南：AI Agent 長期記憶系統實戰',
+      'MemPalace 是給 Claude Code 等 AI agent 用的長期記憶系統：chromadb 做語意搜尋、sqlite 存原始資料，跨 session 找回討論過的內容。本頁整理安裝、MCP 整合、壞索引修復，與用 claude -p 走訂閱省 API 費的做法。',
+    h1: 'MemPalace 教學：AI Agent 長期記憶系統實戰',
     heroParagraph:
       'MemPalace 是給 Claude Code / Hermes Agent 用的長期記憶系統，跨 session 累積知識、自動壓縮、語意搜尋。本頁集合 MemPalace 安裝、3.3.5 救援實錄、HNSW segment quarantine 機制、from-sqlite 重建、claude -p HTTP proxy 省 API 錢的完整教學。',
     intro: [
