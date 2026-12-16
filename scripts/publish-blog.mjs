@@ -7739,6 +7739,40 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'voicestudio-local-tts-voice-cloning-test',
+    title: 'VoiceStudio 實測：本機開源的 ElevenLabs 替代品，中文語音、聲音複製能做到哪',
+    metaDescription:
+      'VoiceStudio 是 AGPL-3.0 開源的本機語音工作室，預設 OmniVoice 模型。實測 Windows 安裝 13 GB、30 秒中文語音 GPU 3 秒、CPU 56 秒，聲音複製 15 秒參考音就夠；沒有台灣口音選項，預設模型權重僅限非商業。',
+    excerpt:
+      'VoiceStudio 是 debpalash 開源的本機語音工作室（AGPL-3.0），用 OmniVoice 模型在自己電腦上做文字轉語音、聲音複製和設計聲音，還附 ElevenLabs 相容 API。我在 Windows 實測：30 秒中文語音 RTX 4070 只要 3 秒、純 CPU 約 56 秒，複製聲音很像——但沒有台灣口音可選，預設模型權重也不能商用。',
+    category: 'AI 工具',
+    tags: ['VoiceStudio', 'OmniVoice', 'TTS', '文字轉語音', '聲音複製', 'ElevenLabs', '本機 AI', '開源'],
+    publishDate: '2026-12-17',
+    faqItems: [
+      {
+        q: '沒有獨立顯卡可以跑 VoiceStudio 嗎？',
+        a: '可以。我設定 OMNIVOICE_DEVICE=cpu 只用 i9-13900KF，30 秒的語音要約 56 秒；RTX 4070 只要約 3 秒。',
+      },
+      {
+        q: 'VoiceStudio 產生的語音可以商用嗎？',
+        a: '用預設的 OmniVoice 模型不行，它的權重是 CC-BY-NC。要商用得在模型管理員換成 Apache 或 MIT 授權的引擎，並逐一確認該模型的授權。',
+      },
+      {
+        q: 'VoiceStudio 可以念台灣口音的中文嗎？',
+        a: '可以念繁體中文和台灣用語，但沒有台灣口音的設定。設計聲音的方言選項只有 12 種中國方言，輸入「台灣口音」會被列為無法辨識。',
+      },
+      {
+        q: '聲音複製需要多長的參考音？',
+        a: 'App 建議 5 到 15 秒清晰的語音。我用 15 秒的朗讀錄音，產出的音高中位數 194 Hz，參考音是 195 Hz。',
+      },
+      {
+        q: '用完要怎麼清乾淨？',
+        a: '除了解除安裝 App，還要刪掉 %APPDATA%\\VoiceStudio（Python 環境，約 6.9 GB），以及 Hugging Face 快取裡的 models--k2-fsa--OmniVoice 等模型資料夾（約 5.6 GB）。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
