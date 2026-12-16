@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-16",
   "scores": {
     "langchain-vs-langgraph-2026": {
       "total": 94,
@@ -3672,6 +3672,24 @@
         "codeFence": 5
       },
       "wordCount": 8698
+    },
+    "voicestudio-local-tts-voice-cloning-test": {
+      "total": 80,
+      "breakdown": {
+        "wordCount": 15,
+        "tldr": 10,
+        "toc": 0,
+        "h2Count": 10,
+        "h2Emoji": 0,
+        "table": 10,
+        "image": 10,
+        "pitfall": 5,
+        "faq": 10,
+        "extLinks": 0,
+        "bannedWords": 5,
+        "codeFence": 5
+      },
+      "wordCount": 6782
     }
   }
 }
