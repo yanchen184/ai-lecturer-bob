@@ -1056,7 +1056,7 @@
     "publishMethod": "scripts/patch-article-content.mjs <slug> --apply（只更新 content + updateDate，不動 title/description 等欄位）",
     "skipped": "首頁觀察期到 12-26 不動；topics/ai-video（12-19）、topics/mempalace（12-31）在觀察期不動；pyjianyingdraft（觀察期到 12-28）不拿來當連結來源",
     "reviewDate": "2027-01-01",
-    "indexingRequestedDate": null,
+    "indexingRequestedDate": "2026-12-18",
     "result": null,
     "resultNote": null,
     "sideFix": "claude-code-lesson-3 內文 8 個內部連結帶舊 /ai-lecturer-bob/blog/ 前綴（production 404），patch-article-content.mjs 偵測到會拒寫，同次改成 /blog/（6 個目標頁皆 200）；claude-code-lesson-3 在 Firestore 有 3 筆同 slug doc，patch 腳本原本取查詢第一筆（ChkUxy80…，前端不渲染），改成先取 docId===slug 的 canonical doc 後重寫"
