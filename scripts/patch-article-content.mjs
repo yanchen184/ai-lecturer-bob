@@ -66,7 +66,15 @@ const apply = process.argv.includes('--apply')
 
 const ARTICLE_PATH = resolve(`public/images/blog/${slug}/article.md`)
 
+// 同 slug 可能有多筆 doc；前端（src/lib/firestore.ts）渲染 docId === slug 那筆，所以先取它。
 async function queryBySlug(s) {
+  const canonical = await fetch(
+    `https://firestore.googleapis.com/v1/projects/${PROJECT_ID}/databases/(default)/documents/${COLLECTION}/${encodeURIComponent(s)}?key=${API_KEY}`
+  )
+  if (canonical.ok) return canonical.json()
+  if (canonical.status !== 404) {
+    throw new Error(`Get canonical doc failed: ${canonical.status} ${await canonical.text()}`)
+  }
   const url = `https://firestore.googleapis.com/v1/projects/${PROJECT_ID}/databases/(default)/documents:runQuery?key=${API_KEY}`
   const body = {
     structuredQuery: {

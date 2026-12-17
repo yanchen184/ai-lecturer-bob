@@ -1059,6 +1059,6 @@
     "indexingRequestedDate": null,
     "result": null,
     "resultNote": null,
-    "sideFix": "claude-code-lesson-3 內文 8 個內部連結帶舊 /ai-lecturer-bob/blog/ 前綴（production 404），patch-article-content.mjs 偵測到會拒寫，同次改成 /blog/（6 個目標頁皆 200）"
+    "sideFix": "claude-code-lesson-3 內文 8 個內部連結帶舊 /ai-lecturer-bob/blog/ 前綴（production 404），patch-article-content.mjs 偵測到會拒寫，同次改成 /blog/（6 個目標頁皆 200）；claude-code-lesson-3 在 Firestore 有 3 筆同 slug doc，patch 腳本原本取查詢第一筆（ChkUxy80…，前端不渲染），改成先取 docId===slug 的 canonical doc 後重寫"
   }
 ]
