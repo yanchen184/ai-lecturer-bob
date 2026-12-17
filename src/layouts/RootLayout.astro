@@ -13,6 +13,9 @@
  */
 import '../styles/global.css';
 import EventTicker from '../components/EventTicker.astro';
+
+// Cloudflare Web Analytics site token（公開值，會出現在每頁 HTML）
+const CF_WEB_ANALYTICS_TOKEN = '89415d75e1144f36a75fd0015f28d13d';
 import {
   PERSON_NAME,
   PERSON_ALTERNATE_NAMES,
@@ -211,6 +214,14 @@ const allJsonLd = Array.isArray(jsonLd)
         />
       ))
     }
+
+    <!-- Cloudflare Web Analytics（yanchen.app 走 DNS-only，邊緣自動注入不會生效，需手動放 beacon） -->
+    <script
+      is:inline
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon={JSON.stringify({ token: CF_WEB_ANALYTICS_TOKEN })}
+    ></script>
   </head>
   <body class="bg-[var(--color-neub-bg)]">
     {!noindex && <EventTicker />}
