@@ -1,6 +1,6 @@
 # Claude Code Skill / Subagent / Slash Command 差在哪?第三堂自動化實戰 + /loop + Hook + Remote Control
 
-> **本文寫給誰看**:訂閱 Claude Pro($20/月)、已看過 [第一堂](/ai-lecturer-bob/blog/claude-code-lesson-1/)、[第二堂](/ai-lecturer-bob/blog/claude-code-lesson-2/) 的人。第二堂寫好兩份 CLAUDE.md,這堂課我們從「給它工作風格」升級到「給它腳本 + 定時 + 遠端遙控」。本文是 2026-05-12 第三堂 54 分鐘的完整紀錄。
+> **本文寫給誰看**:訂閱 Claude Pro($20/月)、已看過 [第一堂](/blog/claude-code-lesson-1/)、[第二堂](/blog/claude-code-lesson-2/) 的人。第二堂寫好兩份 CLAUDE.md,這堂課我們從「給它工作風格」升級到「給它腳本 + 定時 + 遠端遙控」。本文是 2026-05-12 第三堂 54 分鐘的完整紀錄。
 
 ## TL;DR
 
@@ -183,6 +183,8 @@ Hook 是 `~/.claude/settings.json` 裡的設定,讓 Claude Code 在特定事件�
 
 實際 setup 要寫一個簡單 shell script 包 Line Notify API。**為什麼有用**——你叫 Claude Code 跑長任務,你切去做別的事、忘了它,跑完它自己丟訊息到你手機。比你每 30 秒看一次 terminal 健康多了。
 
+同樣的思路換個事件也成立:`UserPromptSubmit` 在你送出訊息時觸發,我拿它跟 `Stop` 配對,做了[送出 prompt 自動開短影片、Claude 回完自動關掉的 hook](/blog/claude-code-hooks-auto-open-short-videos-windows/)。
+
 ## Claude Code Remote Control 怎麼用?手機掃 QR code 操控你電腦
 
 [Remote Control](https://code.claude.com/docs/en/remote-control) 是 2026-02-24 推出、所有方案都能用的 feature。意思是:
@@ -214,7 +216,7 @@ claude /plugin install obra/superpowers-marketplace ralph-wiggum
 
 **逐字稿提到的小坑**:v2.6 / v2.7 偶爾在 iterate count 重置上有 bug,如果你看到它跑超過 20 輪沒停,手動 Ctrl+C 然後 issue 給 obra/superpowers-marketplace。**新手第一次玩設 max-iterate=5**,習慣後再放大。
 
-> 📅 **明天(2026-05-23)會發**:[Claude Code 第四堂——Superpowers + MCP + GitHub + Headless](/ai-lecturer-bob/blog/claude-code-lesson-4/)
+> 📅 **明天(2026-05-23)會發**:[Claude Code 第四堂——Superpowers + MCP + GitHub + Headless](/blog/claude-code-lesson-4/)
 > 第三堂玩過內建的 Skill / Subagent / Loop / Hook;第四堂視角翻轉——「我們自己寫一定不是最優解,要學會用別人寫的」。obra/superpowers 安裝、Twinkle Hub MCP 接台灣政府開放資料、GitHub + gh CLI auth、headless 模式半夜跑 batch。我卡關 3 次、被學員救場 1 次,完整紀錄。
 
 ## 常見問題 FAQ
@@ -223,9 +225,9 @@ claude /plugin install obra/superpowers-marketplace ralph-wiggum
 
 ## 延伸資源
 
-- [系列上一篇:Claude Code 第二堂——馴服 CLAUDE.md + 十大 prompt 定義](/ai-lecturer-bob/blog/claude-code-lesson-2/)
-- [系列下一篇:Claude Code 第四堂——Superpowers + MCP + GitHub](/ai-lecturer-bob/blog/claude-code-lesson-4/)(明天 2026-05-23 上線)
-- [完整系列總覽:Claude Code Pro 訂閱者初階班 4 堂路線](/ai-lecturer-bob/blog/claude-code-pro-class-hub/)
+- [系列上一篇:Claude Code 第二堂——馴服 CLAUDE.md + 十大 prompt 定義](/blog/claude-code-lesson-2/)
+- [系列下一篇:Claude Code 第四堂——Superpowers + MCP + GitHub](/blog/claude-code-lesson-4/)(明天 2026-05-23 上線)
+- [完整系列總覽:Claude Code Pro 訂閱者初階班 4 堂路線](/blog/claude-code-pro-class-hub/)
 - [Claude Code Skill 跟 Subagent 官方文件](https://docs.anthropic.com/en/docs/claude-code/sub-agents) — Skill 跟 Subagent 的官方差別說明
 - [Claude Code Remote Control 官方文件](https://code.claude.com/docs/en/remote-control) — 手機 QR code 操控詳細 setup
 - [Claude Code /loop /schedule 官方文件](https://code.claude.com/docs/en/loop-and-schedule) — autonomous mode 細節
@@ -233,8 +235,8 @@ claude /plugin install obra/superpowers-marketplace ralph-wiggum
 - [Claude Opus 4.7 官方介紹](https://www.anthropic.com/news/claude-opus-4-7) — 升級 model
 - [obra/superpowers-marketplace GitHub repo](https://github.com/obra/superpowers-marketplace) — ralph-wiggum 跟 superpowers 主 plugin 來源
 - 同站延伸:
-  - [Ralph Loop 實戰踩坑紀錄](/ai-lecturer-bob/blog/ralph-loop-real-world/) — ralph-wiggum 進階用法
-  - [Claude Code Astro base path 跟 TaskList 兩個教訓](/ai-lecturer-bob/blog/claude-code-two-lessons-astro-and-tasklist/) — 我自己跑 Subagent 寫文章的踩坑
+  - [Ralph Loop 實戰踩坑紀錄](/blog/ralph-loop-real-world/) — ralph-wiggum 進階用法
+  - [Claude Code Astro base path 跟 TaskList 兩個教訓](/blog/claude-code-two-lessons-astro-and-tasklist/) — 我自己跑 Subagent 寫文章的踩坑
 
 ---
 

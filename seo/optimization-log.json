@@ -484,8 +484,32 @@
       "note": "選此頁理由：不在觀察期的 b 類文章中 28 天曝光最多；2026-07-07 標題優化後仍 0 點擊。內文（Firestore content）未動。"
     },
     "reviewDate": "2026-12-18",
-    "result": null,
-    "resultNote": null
+    "result": {
+      "window": {
+        "start": "2026-12-04",
+        "end": "2026-12-15",
+        "days": 12,
+        "source": "public/gsc-daily 逐日 pages 加總"
+      },
+      "impressions": 0,
+      "clicks": 0,
+      "position": null,
+      "targetQuery": {
+        "query": "musubi tuner",
+        "impressions": 0,
+        "clicks": 0,
+        "position": null
+      },
+      "window28d": {
+        "start": "2026-11-18",
+        "end": "2026-12-15",
+        "impressions": 2,
+        "clicks": 0,
+        "position": 6,
+        "note": "2 曝光都在改前（11-25、11-26，各 1、pos 6）；12-04 改後 0 曝光"
+      }
+    },
+    "resultNote": "改後 12 天（GSC 資料到 12-15）0 曝光 0 點擊（改前 28 天 3 曝光 0 點擊、排名 5.7；改前 90 天 25 曝光、排名 6.7）；目標 query「musubi tuner」改後無曝光。改後沒有曝光，無法判定新 title/description 對 CTR 的效果，未見改善。"
   },
   {
     "date": "2026-12-05",
@@ -901,5 +925,140 @@
     "reviewDate": "2026-12-31",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-18",
+    "type": "a_indexing",
+    "indexingMethod": "GSC URL Inspection API（sc-domain:yanchen.app），sitemap-0.xml 322 個網址逐一查：138 已提交並建立索引、104 已找到-目前尚未建立索引、73 Google 無法辨識的網址、7 已檢索-目前尚未建立索引",
+    "targets": [
+      {
+        "page": "/blog/claude-code-hooks-auto-open-short-videos-windows/",
+        "url": "https://yanchen.app/blog/claude-code-hooks-auto-open-short-videos-windows/",
+        "coverageState": "Google 無法辨識的網址",
+        "targetQuery": "Claude Code hooks / UserPromptSubmit hook",
+        "whySelected": "Windows 11 實作 moyu，Claude Code 2.1.337 實測 3 秒內開 3 個視窗、Esc 不觸發 Stop 改監看 transcript 0.8 秒內關、10/10 行為測試",
+        "baseline": {
+          "window28d": {
+            "start": "2026-11-18",
+            "end": "2026-12-15",
+            "impressions": 0,
+            "clicks": 0,
+            "position": null
+          },
+          "allTime": {
+            "impressions": 0,
+            "clicks": 0,
+            "note": "public/gsc-daily 全期此頁 0 曝光"
+          }
+        },
+        "linksAdded": [
+          {
+            "page": "/blog/claude-code-hook-auto-verify-deploy/",
+            "url": "https://yanchen.app/blog/claude-code-hook-auto-verify-deploy/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/claude-code-hooks-auto-open-short-videos-windows/",
+            "after": "內文加一句含連結「送出 prompt 就自動開短影片、Claude 回完就關掉的 hook」→ /blog/claude-code-hooks-auto-open-short-videos-windows/"
+          },
+          {
+            "page": "/blog/personal-knowledge-base-obsidian-claude-code/",
+            "url": "https://yanchen.app/blog/personal-knowledge-base-obsidian-claude-code/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/claude-code-hooks-auto-open-short-videos-windows/",
+            "after": "內文加一句含連結「送出 prompt 就自動開短影片、Claude 回完就關掉的小工具」→ /blog/claude-code-hooks-auto-open-short-videos-windows/"
+          },
+          {
+            "page": "/blog/claude-code-lesson-3/",
+            "url": "https://yanchen.app/blog/claude-code-lesson-3/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/claude-code-hooks-auto-open-short-videos-windows/",
+            "after": "內文加一句含連結「送出 prompt 自動開短影片、Claude 回完自動關掉的 hook」→ /blog/claude-code-hooks-auto-open-short-videos-windows/"
+          }
+        ],
+        "topicPage": "/blog/topics/claude-code/ 已列出此文（tagMatchers），topics.ts 不改"
+      },
+      {
+        "page": "/blog/phone-local-llm-pocketpal/",
+        "url": "https://yanchen.app/blog/phone-local-llm-pocketpal/",
+        "coverageState": "Google 無法辨識的網址",
+        "targetQuery": "手機跑本地 LLM / PocketPal AI 教學",
+        "whySelected": "iPhone 15 Plus 實測，3 張圖，附模型與機型速度表",
+        "baseline": {
+          "window28d": {
+            "start": "2026-11-18",
+            "end": "2026-12-15",
+            "impressions": 0,
+            "clicks": 0,
+            "position": null
+          },
+          "allTime": {
+            "impressions": 0,
+            "clicks": 0,
+            "note": "public/gsc-daily 全期此頁 0 曝光"
+          }
+        },
+        "linksAdded": [
+          {
+            "page": "/blog/gemma4-31b-cloud-free-no-gpu/",
+            "url": "https://yanchen.app/blog/gemma4-31b-cloud-free-no-gpu/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/phone-local-llm-pocketpal/",
+            "after": "內文加一句含連結「離線跑本地 LLM」→ /blog/phone-local-llm-pocketpal/"
+          },
+          {
+            "page": "/blog/dense-vs-moe-llm-architecture/",
+            "url": "https://yanchen.app/blog/dense-vs-moe-llm-architecture/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/phone-local-llm-pocketpal/",
+            "after": "內文加一句含連結「用 PocketPal AI 跑本地 LLM」→ /blog/phone-local-llm-pocketpal/"
+          }
+        ],
+        "topicPage": "/blog/topics/local-llm-mobile/ 已列出此文（articleSlugs），topics.ts 不改"
+      },
+      {
+        "page": "/blog/whisper-cpp-local-speech-to-text/",
+        "url": "https://yanchen.app/blog/whisper-cpp-local-speech-to-text/",
+        "coverageState": "已找到 - 目前尚未建立索引",
+        "targetQuery": "whisper.cpp 教學 / 本機語音轉文字",
+        "whySelected": "M2 MacBook 8GB 實測三個模型速度與中文品質（base 6.9 倍即時、large-v3-turbo 全對 1.5 倍即時），附終端機截圖",
+        "baseline": {
+          "window28d": {
+            "start": "2026-11-18",
+            "end": "2026-12-15",
+            "impressions": 0,
+            "clicks": 0,
+            "position": null
+          },
+          "allTime": {
+            "impressions": 0,
+            "clicks": 0,
+            "note": "public/gsc-daily 全期此頁 0 曝光"
+          }
+        },
+        "linksAdded": [
+          {
+            "page": "/blog/yt-dlp-chrome-cookie-database-windows/",
+            "url": "https://yanchen.app/blog/yt-dlp-chrome-cookie-database-windows/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/whisper-cpp-local-speech-to-text/",
+            "after": "內文加一句含連結「whisper.cpp 本機語音轉文字」→ /blog/whisper-cpp-local-speech-to-text/"
+          },
+          {
+            "page": "/blog/llm-wiki-claude-code-obsidian-setup/",
+            "url": "https://yanchen.app/blog/llm-wiki-claude-code-obsidian-setup/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/whisper-cpp-local-speech-to-text/",
+            "after": "內文加一句含連結「whisper.cpp 轉成文字」→ /blog/whisper-cpp-local-speech-to-text/"
+          }
+        ],
+        "topicPage": "無合適主題頁；另有 claude-code-reel-auto-edit-pipeline 原本就連到此文"
+      }
+    ],
+    "publishMethod": "scripts/patch-article-content.mjs <slug> --apply（只更新 content + updateDate，不動 title/description 等欄位）",
+    "skipped": "首頁觀察期到 12-26 不動；topics/ai-video（12-19）、topics/mempalace（12-31）在觀察期不動；pyjianyingdraft（觀察期到 12-28）不拿來當連結來源",
+    "reviewDate": "2027-01-01",
+    "indexingRequestedDate": null,
+    "result": null,
+    "resultNote": null,
+    "sideFix": "claude-code-lesson-3 內文 8 個內部連結帶舊 /ai-lecturer-bob/blog/ 前綴（production 404），patch-article-content.mjs 偵測到會拒寫，同次改成 /blog/（6 個目標頁皆 200）"
   }
 ]
