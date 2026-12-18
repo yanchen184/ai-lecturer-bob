@@ -7841,6 +7841,36 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'ace-music-v1-flash-local-song-generation-test',
+    title: 'ACE Music V1 Flash 實測：RTX 4070 12GB 本機生歌，60 秒 BGM 41 秒寫完',
+    metaDescription:
+      'ACE Music V1 Flash 是 TimeDomain 開源的文字生歌模型。我在 RTX 4070 12GB 照 README 安裝，生成 lo-fi、chiptune、繁中流行三首歌：顯存峰值 8.75 GiB，60 秒歌約 40 秒寫完，附試聽檔與授權重點。',
+    excerpt:
+      'ACE Music V1 Flash 是 TimeDomain 在 2026-12-11 開源的文字生歌模型，2B looped 語言模型加 DiT，最長 10 分鐘、48 kHz、30 種語言，可在本機跑。我在 RTX 4070 12GB 上實測，三首歌都比歌本身的長度更快寫完，顯存峰值 8.75 GiB——但冷啟動要 337 秒，繁中咬字有幾處不清楚，結尾是硬切。',
+    category: 'AI 工具',
+    tags: ['ACE Music', 'AI 音樂', 'AI 作曲', '文字生歌', '本機 AI', 'RTX 4070', 'BGM', '開源'],
+    publishDate: '2026-12-28',
+    faqItems: [
+      {
+        q: 'ACE Music V1 Flash 一定要 NVIDIA 顯卡嗎？',
+        a: '不用。官方支援 Apple silicon（MLX）、NVIDIA、AMD，其他 GPU 可以走 Vulkan，也可以用 CPU。不過 Vulkan 和 CPU 要自己用 --backend cpp 指定，官方也只量過 M5 Max。',
+      },
+      {
+        q: 'RTX 4070 12GB 生一首 60 秒的歌要多久？',
+        a: '服務已經在跑的話，我測的 lo-fi 是 41 秒、chiptune 約 39 秒。服務第一次冷啟動要另外等 337 秒。',
+      },
+      {
+        q: '生成的歌可以放 YouTube 嗎？',
+        a: '權重授權允許商用，授權方對輸出不主張權利，但侵權責任在使用者。年營收超過 50 萬美元要通知授權方；做成對外的生歌服務要另簽授權。',
+      },
+      {
+        q: '歌詞可以用繁體中文嗎？',
+        a: '可以。我用繁中歌詞生了一首 75 秒的國語流行歌，Whisper 轉寫回來八句順序都對，但「游標」「執行」和中英夾雜的「bug」咬字不清楚。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
