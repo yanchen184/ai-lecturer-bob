@@ -7901,6 +7901,36 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'jane-street-socratic-tutor-skill-test',
+    title: 'Jane Street agent_skills 實測：socratic-tutor 把 Claude 變成不給答案的家教',
+    metaDescription:
+      'Jane Street 開源的 socratic-tutor skill（MIT）讓 AI 用提問教你。我在 Claude Code + Opus 5.5 跑了 20 輪：觸發判斷、答錯追問、進度表、save state 接續、just tell me，附安裝方式與限制。',
+    excerpt:
+      'Jane Street 在 2026-11-03 開源的 agent_skills（MIT）目前只有一支 socratic-tutor：一份 5 KB 的 SKILL.md，讓 AI 先診斷、再一次問一題、答錯不給答案。我在 Claude Code 跑了 20 輪，「教我／考我」5 次全觸發、答錯和半對都會被追問——想練到真懂很好用，只想要答案時別叫它。',
+    category: 'AI 工具',
+    tags: ['Jane Street', 'socratic-tutor', 'agent skills', 'Claude Code Skill', '蘇格拉底教學法', 'AI 家教', 'SKILL.md'],
+    publishDate: '2027-01-04',
+    faqItems: [
+      {
+        q: 'socratic-tutor 只能在 Claude Code 用嗎？',
+        a: '不是。它是通用的 SKILL.md 格式，支援 skill 的 agent 都能複製資料夾使用；README 也說可以把 SKILL.md 內文貼進一般聊天機器人的對話或 system prompt。我這次只實測了 Claude Code。',
+      },
+      {
+        q: '怎麼讓 socratic-tutor 開始上課？',
+        a: '講「教我 X」「考考我 X」「quiz me on X」。我實測這三種說法 5 次全部觸發；「什麼是 X」這種一次性問題不會觸發，「幫我搞懂 X」2 次也都沒觸發。',
+      },
+      {
+        q: '中途想直接看答案怎麼辦？',
+        a: '打 just tell me。它會直接解釋當下這一題，接著馬上換角度再出一題確認你懂了，下一題又回到提問模式。',
+      },
+      {
+        q: '關掉對話後進度會消失嗎？',
+        a: '會，它沒有存檔功能。結束前打 save state 拿到一段文字存檔，下次在新對話開頭貼上 resume from: 加那段文字，我實測可以接著上。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
