@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-18",
   "scores": {
     "langchain-vs-langgraph-2026": {
       "total": 94,
@@ -3690,6 +3690,24 @@
         "codeFence": 5
       },
       "wordCount": 6782
+    },
+    "tokeneconomizer-claude-code-token-test": {
+      "total": 75,
+      "breakdown": {
+        "wordCount": 15,
+        "tldr": 10,
+        "toc": 0,
+        "h2Count": 10,
+        "h2Emoji": 0,
+        "table": 10,
+        "image": 10,
+        "pitfall": 0,
+        "faq": 10,
+        "extLinks": 0,
+        "bannedWords": 5,
+        "codeFence": 5
+      },
+      "wordCount": 8111
     }
   }
 }
