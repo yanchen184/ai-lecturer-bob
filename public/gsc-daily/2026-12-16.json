@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "impressions": 5,
+  "clicks": 1,
+  "ctr": 20.0,
+  "position": 4.0,
+  "queries": [],
+  "pages": [
+    {
+      "page": "/",
+      "impressions": 3,
+      "clicks": 1,
+      "ctr": 33.33,
+      "position": 5.7
+    },
+    {
+      "page": "/blog/ai-digital-twin-deep-interview-stanford-test/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "/style/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    }
+  ]
+}
