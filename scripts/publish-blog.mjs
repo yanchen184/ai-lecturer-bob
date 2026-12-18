@@ -7875,7 +7875,7 @@ const posts = [
     slug: 'unlimited-svg-image-to-svg-local-test',
     title: 'Unlimited-SVG 實測：百度開源圖轉 SVG 模型，RTX 4070 把流程圖還原成可改字的向量',
     metaDescription:
-      'Unlimited-SVG 是百度開源的圖轉 SVG 模型（MIT）。我在 Windows 11 + RTX 4070 12GB 實測流程圖、圖表、圖示：輸出真的 <text> 文字和語意分組，但一張流程圖要 249 秒、顯存峰值 12.67 GiB，附安裝步驟與 VTracer 對照。',
+      'Unlimited-SVG 是百度開源的圖轉 SVG 模型（MIT）。我在 Windows 11 + RTX 4070 12GB 實測流程圖、圖表、圖示、插畫：輸出真的 <text> 文字和語意分組，但一張流程圖要 249 秒、顯存峰值 12.67 GiB，附安裝步驟與 VTracer 對照。',
     excerpt:
       'Unlimited-SVG 是百度 ERNIE 團隊 2026-12-01 開源的 MIT 模型，把點陣圖重畫成帶 <text> 文字和語意分組的 SVG，3B MoE 每個 token 只啟用約 0.5B。我在 Windows 上的 RTX 4070 12GB 實測，流程圖還原得幾乎全對、改字一分鐘搞定——但一張要 249 秒、顯存超過 12GB，官方也只支援 Linux。',
     category: 'AI 工具',
