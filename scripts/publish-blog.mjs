@@ -7931,6 +7931,40 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'haru-4b-full-duplex-voice-model-rtx-4070-test',
+    title: 'Haru-4B 實測：RTX 4070 跑全雙工語音對話模型，英文能聊、中文還不行',
+    metaDescription:
+      'Haru-4B 是 Apache-2.0 開源的全雙工語音對話模型，可邊聽邊說、互相插話。實測 RTX 4070 12GB 峰值 10.5 GiB，補裝 flash-linear-attention 並開 Triton codec 後每幀 124 ms 勉強即時；英文能接話，中文輸出簡體且答非所問。',
+    excerpt:
+      'Haru-4B 是日本 higurashi 在 2026-11 開源的全雙工語音對話模型（Apache-2.0），邊聽邊說、可以互相插話，用角色卡加一段參考音決定人設和聲音。我在 RTX 4070 12GB 實測：照 README 裝每幀 215 ms 跟不上，補兩個套件、開 Triton codec 才壓到 124 ms 勉強即時——英文能聊，中文回簡體還答非所問，目前是研究用的基底模型。',
+    category: 'AI 工具',
+    tags: ['Haru', 'Haru-4B', '全雙工', '語音對話', '語音 AI', '本機 AI', 'RTX 4070', '開源'],
+    publishDate: '2027-01-07',
+    faqItems: [
+      {
+        q: 'Haru-4B 需要多少顯示卡記憶體？',
+        a: '官方寫約 12 GB。我在 RTX 4070 12GB 上實測，載入後 9.92 GiB，對話峰值 10.5 GiB。',
+      },
+      {
+        q: 'RTX 4070 能即時跑 Haru-4B 嗎？',
+        a: '要補裝 triton-windows 和 flash-linear-attention，並加 --codec-backend triton，每幀中位數約 124 ms，低於 133 ms 的即時預算，但偶爾會超時。只照 README 安裝的話每幀約 215 ms，跟不上。',
+      },
+      {
+        q: 'Haru-4B 能講中文嗎？',
+        a: '能講，但這次測試輸出的是簡體字，內容淺、會重複，沒有回答我問的跑步建議。比較像會說中文的基底模型，不是可用的中文助理。',
+      },
+      {
+        q: 'Haru-4B 可以商用嗎？',
+        a: '程式碼和權重都是 Apache-2.0，可以商用。但聲音要用你有權使用的，官方也提醒它是研究用的基底模型，不保證回答正確。',
+      },
+      {
+        q: '沒有 NVIDIA 顯示卡能跑 Haru-4B 嗎？',
+        a: 'Apple 晶片的 Mac 可以用官方的 MLX 後端和原生 macOS App。我這次只測了 Windows 加 NVIDIA。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
