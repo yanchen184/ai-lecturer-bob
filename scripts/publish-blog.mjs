@@ -7773,6 +7773,40 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'tokeneconomizer-claude-code-token-test',
+    title: 'TokenEconomizer 實測：Microsoft 開源的 Claude Code 省 token 外掛，同任務省 13.8%',
+    metaDescription:
+      'TokenEconomizer 是 Microsoft Research 與 UC Berkeley 開源的 coding agent 省 token 外掛（MIT）。我在 Claude Code 先跑 7 個學習 session，再用同一任務 A/B 各 3 次：成本少 13.8%、token 少 21.5%，品質相同。',
+    excerpt:
+      'TokenEconomizer 是 Microsoft Research 與 UC Berkeley 在 2026 年 10 月開源的 coding agent 外掛（MIT），跨 session 學習後自動砍掉沒用到的工具、把 repo 事實注入開場。我在 Claude Code 2.1.351 實測同一任務各 3 次：成本少 13.8%、品質相同——但要先在同一個 repo 累積幾個 session 才會開始省。',
+    category: 'AI 工具',
+    tags: ['TokenEconomizer', 'Claude Code', 'token', 'AI 成本', 'Microsoft', 'MCP', 'coding agent', '開源'],
+    publishDate: '2026-12-21',
+    faqItems: [
+      {
+        q: 'TokenEconomizer 需要 GPU 嗎？',
+        a: '不需要。它是純標準函式庫的 Python 套件（3.10 以上），額外的判斷與整理呼叫走你自己的 agent CLI，在 Claude Code 上預設用 haiku。',
+      },
+      {
+        q: '裝好馬上就會省 token 嗎？',
+        a: '不會。工具要連續 5 個 session 沒用到才會被 deny，事實要 3 個 session 確認才會注入。我的實測是第 5 個 session 開始注入第一條事實。',
+      },
+      {
+        q: '用 Claude Max 訂閱也有差嗎？',
+        a: '有。訂閱制看的是用量上限，省下的 token 等於同樣額度能做更多事。文中的金額是 Claude Code 回報的 API 等值價格，用來比較兩組的相對差異。',
+      },
+      {
+        q: 'TokenEconomizer 會把我的程式碼傳出去嗎？',
+        a: '它的額外模型呼叫走你自己的 agent CLI，跟平常用的模型供應商一樣。feedback 功能只有在你選 Share 時才會送出計數摘要。',
+      },
+      {
+        q: 'Claude Code 版本超出支援範圍能用嗎？',
+        a: '我在 2.1.351 上測，hooks、事實注入、deny 都有運作，但官方只保證 2.1.300 到 2.1.329。升級 Claude Code 後要用 te status 確認它還有在記錄 session。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
