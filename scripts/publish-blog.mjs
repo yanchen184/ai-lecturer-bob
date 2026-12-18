@@ -7965,6 +7965,40 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'opensky-voice-control-computer-windows-test',
+    title: 'Opensky 實測：開源「用講的操控電腦」在 Windows 跑 ChatGPT 與離線兩條路線',
+    metaDescription:
+      'Opensky 是 MIT 開源桌面 agent，看主螢幕截圖替你點按、打字、捲動。Windows 0.9.1 實測：內建指令 0.7～2 秒，ChatGPT 路線搜尋 25.8 秒、算 123×45 花 54.8 秒；離線 qwen3-vl 8B 冷載入 4 分 19 秒要先預載，而且只看主螢幕。',
+    excerpt:
+      'Opensky 是 2026-12-14 上 GitHub、四天破 5,000 星的 MIT 開源桌面 agent，講一句或打一句話，它截主螢幕的圖交給 ChatGPT 或本機 Ollama，再替你點按、打字、捲動。我在 Windows 實測 0.9.1：內建指令 0.7～2 秒，ChatGPT 路線一個任務 25～55 秒能完成，離線 8B 模型冷載入 4 分 19 秒得先預載——而且視窗在第二螢幕它就看不到，語音這次也沒測成。',
+    category: 'AI 工具',
+    tags: ['Opensky', '桌面 agent', '語音操控電腦', 'Computer Use', 'ChatGPT', 'Ollama', 'Qwen3-VL', '開源', 'Windows'],
+    publishDate: '2027-01-11',
+    faqItems: [
+      {
+        q: 'Opensky 免費嗎？',
+        a: '程式是 MIT 授權、免費。內建指令和本機模型沒有 API 費用；選 ChatGPT 路線的話，用量算進你的 ChatGPT 方案。',
+      },
+      {
+        q: 'Opensky 支援中文嗎？',
+        a: '支援。Settings → Voice → Language 設成 Automatic 或 Chinese 時，「向下捲動」「打開計算機」這類固定句型會在本機直接執行，約 0.7～2 秒；其他句子交給 AI 判斷，ChatGPT 路線實測一個任務 25～55 秒。',
+      },
+      {
+        q: 'Opensky 可以完全離線嗎？',
+        a: '可以，選內建的本機模型，或接 Ollama 這類相容 OpenAI API 的本機伺服器，截圖只留在本機。我接 Ollama 跑 qwen3-vl 8B，顯存約 5.9 GB，但冷載入要 4 分 19 秒，要先手動預載；GPU 被其他程式占用時會逾時。',
+      },
+      {
+        q: '雙螢幕可以用 Opensky 嗎？',
+        a: '可以裝，但它只看主螢幕。我實測時 Chrome 在第二螢幕，AI 看不到而失敗，把視窗移到主螢幕後同一句話 25.8 秒成功。',
+      },
+      {
+        q: 'Opensky 的 Windows 安裝檔安全嗎？',
+        a: '官方 release 附 SHA256SUMS。我下載的 0.9.1 安裝檔雜湊與清單一致，程式碼簽章有效，簽署者是 Monstar Lab Pte Ltd。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
