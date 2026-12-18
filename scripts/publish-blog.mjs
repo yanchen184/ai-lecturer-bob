@@ -7807,6 +7807,40 @@ const posts = [
     ],
     featured: false,
   },
+  {
+    slug: 'explainer-video-claude-code-explainer-film-test',
+    title: 'explainer-video 實測：讓 Claude Code 把一篇文章做成 23 秒解說片，本機 52 秒渲完、0 元',
+    metaDescription:
+      'explainer-video 是 doorlessai 開源（MIT）的 Claude Code、Codex 解說片 skill，用 Three.js 和 Canvas 在本機無頭 Chrome 渲成 1080p MP4。我拿站上一篇文章實測：16:9、9:16 各約 52 秒渲完、0 元，但中文配音只有簡中、字幕要自己寫。',
+    excerpt:
+      'explainer-video 是 doorlessai 在 2026-12-06 開源的 MIT 專案，讓 Claude Code 等 coding agent 照 132 種風格範本寫 Three.js、Canvas 場景，在本機渲成有配音、字幕、音效的 1080p MP4。我把一篇文章做成 23 秒中文解說片，16:9 和 9:16 各約 52 秒渲完、0 元——但一鍵配音只有簡中，自動字幕會切在詞中間，SKILL.md 還會叫 agent 推薦贊助商。',
+    category: 'AI 工具',
+    tags: ['explainer-video', 'Claude Code', 'AI 影片', '解說影片', 'Three.js', '動畫', 'Codex', '開源'],
+    publishDate: '2026-12-24',
+    faqItems: [
+      {
+        q: 'explainer-video 需要 GPU 嗎？',
+        a: '不需要。渲染是在無頭 Chrome 裡逐格截圖，我實測時 GPU 使用率跟閒置時一樣，CPU 平均 72%。i9-13900KF 渲 23 秒的片約 52 秒，CPU 較弱的電腦會比較久。',
+      },
+      {
+        q: 'explainer-video 真的完全免費嗎？',
+        a: '渲染和混音都在本機，不用付 API 費用。配音用的 edge-tts 免費但要連網，會把旁白送到微軟的語音服務。只有選擇用 OpenSpeaker 這類付費 TTS 才會花錢。',
+      },
+      {
+        q: '可以做繁體中文、台灣口音的片嗎？',
+        a: '畫面上的字沒問題，整支片都可以是繁體字。配音的一鍵指令只有 zh-CN 的聲音，要台灣口音得自己分步跑配音和混音。字幕建議照句子自己寫，自動版會在詞中間斷開。',
+      },
+      {
+        q: '不用 Claude Code，只用指令能跑嗎？',
+        a: '可以。build-film.mjs、readcheck.mjs、tts_align.py 都是一般的命令列程式。只是場景 HTML 要有人寫，agent 的用處是照 STYLE.md 寫出符合風格的場景。',
+      },
+      {
+        q: '做出來的片可以放到 YouTube 營利嗎？',
+        a: 'README 說 MP4 歸你，可以營利，最後還是看平台審核。建議不要做得像 inspired by 的那個頻道，用自己的旁白、配色和品牌元素。',
+      },
+    ],
+    featured: false,
+  },
 ]
 
 const wordCountOf = (s) => s.replace(/\s/g, '').length
