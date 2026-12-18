@@ -1201,7 +1201,7 @@
     "publishMethod": "scripts/patch-article-content.mjs <slug> --apply（只更新 content + updateDate）",
     "skipped": "首頁觀察期到 12-26 不動；/blog/topics/ai-video/ 與 /blog/ 已連到三篇中的兩篇／三篇，不改；12-18 三篇不重複",
     "reviewDate": "2027-01-02",
-    "indexingRequestedDate": null,
+    "indexingRequestedDate": "2026-12-19",
     "result": null,
     "resultNote": null
   }
