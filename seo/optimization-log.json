@@ -545,8 +545,25 @@
       "note": "選此頁理由：不在觀察期的 b 類中 28 天曝光最多；頁面已收 32 篇文章，舊 title 與首段只涵蓋早期 LoRA／I2V 文。meta description 未動：metaDescription 同時顯示在 /blog/topics/ 的卡片，該頁觀察到 2026-12-16。"
     },
     "reviewDate": "2026-12-19",
-    "result": null,
-    "resultNote": null
+    "result": {
+      "window": {
+        "start": "2026-12-06",
+        "end": "2026-12-16",
+        "days": 11,
+        "note": "public/gsc-daily 最新到 2026-12-16，改後 14 天只有 11 天資料"
+      },
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "compareTo": {
+        "start": "2026-11-22",
+        "end": "2026-12-05",
+        "impressions": 1,
+        "clicks": 0,
+        "position": 5
+      }
+    },
+    "resultNote": "改後 11 天 1 次曝光、0 點擊、排名 9；改前 14 天同為 1 次曝光（排名 5），改前 28 天 3 次。樣本太小看不出 title/H1 改動的效果，維持現狀，不回滾也不再改。"
   },
   {
     "date": "2026-12-08",
@@ -1060,5 +1077,132 @@
     "result": null,
     "resultNote": null,
     "sideFix": "claude-code-lesson-3 內文 8 個內部連結帶舊 /ai-lecturer-bob/blog/ 前綴（production 404），patch-article-content.mjs 偵測到會拒寫，同次改成 /blog/（6 個目標頁皆 200）；claude-code-lesson-3 在 Firestore 有 3 筆同 slug doc，patch 腳本原本取查詢第一筆（ChkUxy80…，前端不渲染），改成先取 docId===slug 的 canonical doc 後重寫"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "a_indexing",
+    "indexingMethod": "GSC URL Inspection API（sc-domain:yanchen.app）：12-18 未 PASS 的 184 個網址重查，87 已找到-目前尚未建立索引、85 Google 無法辨識的網址、7 已檢索-目前尚未建立索引、5 新收錄（含 12-18 補連結的 whisper-cpp-local-speech-to-text，lastCrawl 2026-12-17）",
+    "targets": [
+      {
+        "page": "/blog/rtx-4070-wan22-i2v-loop/",
+        "url": "https://yanchen.app/blog/rtx-4070-wan22-i2v-loop/",
+        "coverageState": "已找到 - 目前尚未建立索引",
+        "targetQuery": "RTX 4070 Wan 2.2 / 12GB 跑 Wan2.2 I2V OOM",
+        "whySelected": "RTX 4070 12GB 跑 14B I2V 實測（fp8 + lightx2v 4-step LoRA、5 分鐘出 8 秒影片、首尾幀無縫 loop），5 張圖；/blog/topics/ai-video/ articleSlugs 已列",
+        "baseline": {
+          "window28d": {
+            "start": "2026-11-19",
+            "end": "2026-12-16",
+            "impressions": 0,
+            "clicks": 0,
+            "position": null
+          },
+          "allTime": {
+            "impressions": 0,
+            "clicks": 0,
+            "note": "public/gsc-daily 全期此頁 0 曝光"
+          }
+        },
+        "linksAdded": [
+          {
+            "page": "/blog/ai-avatar-follow-cursor-wan22/",
+            "url": "https://yanchen.app/blog/ai-avatar-follow-cursor-wan22/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/rtx-4070-wan22-i2v-loop/",
+            "after": "環境表後加一句含連結「RTX 4070 12GB 跑 Wan 2.2 I2V 的實測」 → /blog/rtx-4070-wan22-i2v-loop/"
+          },
+          {
+            "page": "/blog/what-if-tilapia-weight-doubling-exponential-shorts/",
+            "url": "https://yanchen.app/blog/what-if-tilapia-weight-doubling-exponential-shorts/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/rtx-4070-wan22-i2v-loop/",
+            "after": "環境表後加一句含連結「RTX 4070 跑 Wan 2.2 14B I2V 的實測」 → /blog/rtx-4070-wan22-i2v-loop/"
+          }
+        ],
+        "existingInbound": "ai-kids-cartoon-youtube-income-reel-test 原本就連到此文（無結尾斜線）"
+      },
+      {
+        "page": "/blog/ai-video-camera-movement-terms-wan22-test/",
+        "url": "https://yanchen.app/blog/ai-video-camera-movement-terms-wan22-test/",
+        "coverageState": "已找到 - 目前尚未建立索引",
+        "targetQuery": "AI 影片運鏡術語 / Wan2.2 運鏡 prompt",
+        "whySelected": "本機 Wan2.2 同場景同 seed 6 支運鏡實測（dolly in ×1.15、orbit/crane up 失敗），7 張圖，附 24 種運鏡中英對照表",
+        "baseline": {
+          "window28d": {
+            "start": "2026-11-19",
+            "end": "2026-12-16",
+            "impressions": 0,
+            "clicks": 0,
+            "position": null
+          },
+          "allTime": {
+            "impressions": 0,
+            "clicks": 0,
+            "note": "public/gsc-daily 全期此頁 0 曝光"
+          }
+        },
+        "linksAdded": [
+          {
+            "page": "/blog/what-if-tilapia-weight-doubling-exponential-shorts/",
+            "url": "https://yanchen.app/blog/what-if-tilapia-weight-doubling-exponential-shorts/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/ai-video-camera-movement-terms-wan22-test/",
+            "after": "prompt 範例後加一句含連結「6 種運鏡術語」 → /blog/ai-video-camera-movement-terms-wan22-test/"
+          },
+          {
+            "page": "/blog/ai-virtual-employee-plumber-ip-short-drama/",
+            "url": "https://yanchen.app/blog/ai-virtual-employee-plumber-ip-short-drama/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/ai-video-camera-movement-terms-wan22-test/",
+            "after": "STYLE 說明句接一句含連結「AI 影片運鏡術語在 Wan2.2 上有效」 → /blog/ai-video-camera-movement-terms-wan22-test/"
+          }
+        ],
+        "existingInbound": "ai-cat-night-fishing-reel-phone-footage-prompt-wan22 頁面原本就連到此文"
+      },
+      {
+        "page": "/blog/ai-image-gray-clay-pose-ab-test/",
+        "url": "https://yanchen.app/blog/ai-image-gray-clay-pose-ab-test/",
+        "coverageState": "已找到 - 目前尚未建立索引",
+        "targetQuery": "AI 生圖姿勢跑掉 / 灰模參考圖",
+        "whySelected": "Codex 生圖 3 組姿勢 A/B（原圖直接生 vs 灰模再生各 2 次），9 張圖，量測頭手位置與顏色偏移",
+        "baseline": {
+          "window28d": {
+            "start": "2026-11-19",
+            "end": "2026-12-16",
+            "impressions": 0,
+            "clicks": 0,
+            "position": null
+          },
+          "allTime": {
+            "impressions": 0,
+            "clicks": 0,
+            "note": "public/gsc-daily 全期此頁 0 曝光"
+          }
+        },
+        "linksAdded": [
+          {
+            "page": "/blog/ai-character-sheet-prompt-face-test/",
+            "url": "https://yanchen.app/blog/ai-character-sheet-prompt-face-test/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/ai-image-gray-clay-pose-ab-test/",
+            "after": "「這個做法在哪裡會失敗」加一條含連結「先把參考圖轉成灰模再生」 → /blog/ai-image-gray-clay-pose-ab-test/"
+          },
+          {
+            "page": "/blog/ai-cat-night-fishing-reel-phone-footage-prompt-wan22/",
+            "url": "https://yanchen.app/blog/ai-cat-night-fishing-reel-phone-footage-prompt-wan22/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/ai-image-gray-clay-pose-ab-test/",
+            "after": "正式版步驟 1 接一句含連結「先轉灰模再生」 → /blog/ai-image-gray-clay-pose-ab-test/"
+          }
+        ],
+        "existingInbound": "已收錄頁中只有 /blog/ 列表連到此文"
+      }
+    ],
+    "publishMethod": "scripts/patch-article-content.mjs <slug> --apply（只更新 content + updateDate）",
+    "skipped": "首頁觀察期到 12-26 不動；/blog/topics/ai-video/ 與 /blog/ 已連到三篇中的兩篇／三篇，不改；12-18 三篇不重複",
+    "reviewDate": "2027-01-02",
+    "indexingRequestedDate": null,
+    "result": null,
+    "resultNote": null
   }
 ]
