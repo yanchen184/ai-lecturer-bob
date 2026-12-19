@@ -1335,7 +1335,7 @@
     "skipped": "首頁觀察期到 12-26 不動；12-18／12-19 的 6 篇目標與 14 天內改過的頁不當目標也不當連結來源；touchdesigner-rfid、threejs-low-poly-game-map 內容也紮實，但已收錄頁中沒有同主題文章可自然連過去，留待之後",
     "sideFix": "claude-code-lesson-4 內文 15 個內部連結帶舊 /ai-lecturer-bob/blog/ 前綴（production 404，8 個目標頁改 /blog/ 後皆 200），patch-article-content.mjs 偵測到會拒寫，同次改成 /blog/",
     "reviewDate": "2027-01-03",
-    "indexingRequestedDate": null,
+    "indexingRequestedDate": "2026-12-20",
     "result": null,
     "resultNote": null
   }
