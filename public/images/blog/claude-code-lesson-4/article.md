@@ -1,6 +1,6 @@
 # obra superpowers 怎麼裝?Claude Code 第四堂——MCP + GitHub + Headless 接生態系完整實戰
 
-> **本文寫給誰看**:訂閱 Claude Pro($20/月)、已看過 [第一堂](/ai-lecturer-bob/blog/claude-code-lesson-1/)、[第二堂](/ai-lecturer-bob/blog/claude-code-lesson-2/)、[第三堂](/ai-lecturer-bob/blog/claude-code-lesson-3/) 的人。第三堂講內建工具,第四堂講「怎麼用別人寫的」——這堂課我卡關 3 次、被學員救場 1 次,這篇文章照實際發生的寫,不是教學計畫的版本。本文是 2026-05-19 第四堂 55 分鐘的完整紀錄。
+> **本文寫給誰看**:訂閱 Claude Pro($20/月)、已看過 [第一堂](/blog/claude-code-lesson-1/)、[第二堂](/blog/claude-code-lesson-2/)、[第三堂](/blog/claude-code-lesson-3/) 的人。第三堂講內建工具,第四堂講「怎麼用別人寫的」——這堂課我卡關 3 次、被學員救場 1 次,這篇文章照實際發生的寫,不是教學計畫的版本。本文是 2026-05-19 第四堂 55 分鐘的完整紀錄。
 
 ## TL;DR
 
@@ -132,6 +132,8 @@ ORDER BY date DESC LIMIT 10
 
 [Twinkle Hub 文件](https://hub.twinkleai.tw/en) 列了 20 個 domain,包括不動產 / 立法院 / 採購 / 醫療 / 環境 / 治安——對研究、寫報告、新聞稿、論文,都是巨大省時。
 
+MCP 也可以自己寫。我用 340 行 Python 標準庫做過一支 [讓 Claude 查台股的 MCP](/blog/claude-stock-mcp-longbridge-taiwan/)，免帳號、只讀，2330、0050 都查得到。
+
 > **小坑**:Pro 訂閱接 MCP 沒有額外費用,但 MCP server 本身如果走 HTTP(像 Twinkle Hub),你電腦要保持連網。Twinkle Hub 是 SaaS-style,我這台 Mac 一斷網它就 lose connection、要 reconnect。
 
 ## GitHub 註冊 + gh CLI auth 怎麼弄?被學員救場的踩坑
@@ -193,7 +195,7 @@ done
 
 四堂結束你應該能做到:**「給 Claude 一個方向、自己去睡覺、早上看結果」**——這就是 Pro 訂閱($20/月)的最高 ROI 玩法。
 
-> 📚 **完整系列導讀**:這是 Claude Code Pro 訂閱初階班最後一堂。如果你還沒看過前三堂,完整順序是 [第一堂:訂閱開始怎麼用](/ai-lecturer-bob/blog/claude-code-lesson-1/) → [第二堂:CLAUDE.md 怎麼寫](/ai-lecturer-bob/blog/claude-code-lesson-2/) → [第三堂:Skill / Subagent / Slash Command 自動化](/ai-lecturer-bob/blog/claude-code-lesson-3/) → 第四堂(本篇)。想一次看完四堂的索引去 [Claude Code Pro 訂閱初階班完整索引](/ai-lecturer-bob/blog/claude-code-pro-class-hub/)。
+> 📚 **完整系列導讀**:這是 Claude Code Pro 訂閱初階班最後一堂。如果你還沒看過前三堂,完整順序是 [第一堂:訂閱開始怎麼用](/blog/claude-code-lesson-1/) → [第二堂:CLAUDE.md 怎麼寫](/blog/claude-code-lesson-2/) → [第三堂:Skill / Subagent / Slash Command 自動化](/blog/claude-code-lesson-3/) → 第四堂(本篇)。想一次看完四堂的索引去 [Claude Code Pro 訂閱初階班完整索引](/blog/claude-code-pro-class-hub/)。
 
 ## 常見問題 FAQ
 
@@ -203,8 +205,8 @@ done
 
 這個 Pro 版初階班四堂課就到這。如果你想繼續深入,下一步建議:
 1. **進階:寫自己的 plugin / skill**——參考 Jesse Vincent 的 Superpowers 結構
-2. **進階:接公司內網 LLM**——走 Anthropic-compatible API wrapper 自架,我有寫一篇 [MemPalace + claude -p HTTP proxy](/ai-lecturer-bob/blog/mempalace-3-3-5-claude-p-proxy/) 是這個方向
-3. **進階:Cursor / Cline / Hermes Agent 並用**——三家各有強項,Claude Code 不是唯一解,我寫了 [Hermes Agent 入門](/ai-lecturer-bob/blog/hermes-agent-intro/) 對照
+2. **進階:接公司內網 LLM**——走 Anthropic-compatible API wrapper 自架,我有寫一篇 [MemPalace + claude -p HTTP proxy](/blog/mempalace-3-3-5-claude-p-proxy/) 是這個方向
+3. **進階:Cursor / Cline / Hermes Agent 並用**——三家各有強項,Claude Code 不是唯一解,我寫了 [Hermes Agent 入門](/blog/hermes-agent-intro/) 對照
 
 我自己會繼續開「中階班」(自己寫 plugin / 公司導入)、「進階班」(多 agent orchestration、production 部署),如果你訂閱 Pro 又想繼續學,留你的 email 我下期開新班會通知。
 
@@ -217,12 +219,12 @@ done
 - [GitHub CLI 安裝](https://cli.github.com/) — `gh auth login` 入口
 - [data.gov.tw 政府資料開放平台](https://data.gov.tw/) — Twinkle Hub 的原始資料來源
 - 同站延伸:
-  - [Claude Code Pro 訂閱初階班完整索引](/ai-lecturer-bob/blog/claude-code-pro-class-hub/) — 四堂一次看完的 Hub 頁
-  - [Claude Code 入門第一堂:訂閱開始怎麼用](/ai-lecturer-bob/blog/claude-code-lesson-1/) — 4 demo + permission mode + 邊界
-  - [CLAUDE.md 怎麼寫?Claude Code 第二堂](/ai-lecturer-bob/blog/claude-code-lesson-2/) — 馴服系統提示 + 十大 prompt 定義
-  - [Claude Code Skill / Subagent / Slash Command 差在哪?](/ai-lecturer-bob/blog/claude-code-lesson-3/) — 第三堂自動化實戰
-  - [obra superpowers vs 手寫 skill 比較](/ai-lecturer-bob/blog/superpowers-vs-handcrafted-skills/) — 什麼時候該裝、什麼時候該自己寫
-  - [Ralph Loop 實戰](/ai-lecturer-bob/blog/ralph-loop-real-world/) — Superpowers Marketplace ralph-wiggum 的進階用法
+  - [Claude Code Pro 訂閱初階班完整索引](/blog/claude-code-pro-class-hub/) — 四堂一次看完的 Hub 頁
+  - [Claude Code 入門第一堂:訂閱開始怎麼用](/blog/claude-code-lesson-1/) — 4 demo + permission mode + 邊界
+  - [CLAUDE.md 怎麼寫?Claude Code 第二堂](/blog/claude-code-lesson-2/) — 馴服系統提示 + 十大 prompt 定義
+  - [Claude Code Skill / Subagent / Slash Command 差在哪?](/blog/claude-code-lesson-3/) — 第三堂自動化實戰
+  - [obra superpowers vs 手寫 skill 比較](/blog/superpowers-vs-handcrafted-skills/) — 什麼時候該裝、什麼時候該自己寫
+  - [Ralph Loop 實戰](/blog/ralph-loop-real-world/) — Superpowers Marketplace ralph-wiggum 的進階用法
 
 ---
 

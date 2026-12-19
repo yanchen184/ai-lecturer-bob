@@ -344,7 +344,7 @@ export const topics: TopicConfig[] = [
       '**有哪些值得抄的 Skill？** SEO 量化計分（12 條 100 分公式）、Brand Voice Profile（抽自己寫作指紋擋 AI 腔）、Live Search Injection（即時查證防數字過時）、Ralph Loop（Stop Hook 監工）、blog-create（一條龍寫作）。每個都有完整教學文章。',
     ],
     tagMatchers: ['Skills', 'Claude Code', 'Skill', 'Superpowers', 'Brand Voice', 'SEO', 'Content Score', 'Ralph Loop', 'blog-create', 'Fact Check'],
-    articleSlugs: ['superpowers-vs-handcrafted-skills', 'karpathy-claude-skills', 'seo-content-score', 'brand-voice-profile', 'live-search-injection', 'blog-create-skill-overview', 'ralph-loop-skill', 'ralph-loop-real-world', 'claude-pptx-skill', 'claude-frontend-design-plugin-guide', 'ai-batch-seo-refactor-44-articles'],
+    articleSlugs: ['superpowers-vs-handcrafted-skills', 'karpathy-claude-skills', 'seo-content-score', 'brand-voice-profile', 'live-search-injection', 'blog-create-skill-overview', 'ralph-loop-skill', 'ralph-loop-real-world', 'claude-pptx-skill', 'claude-frontend-design-plugin-guide', 'ai-batch-seo-refactor-44-articles', 'sprite-stacking-skill-pseudo-3d-pixel-art'],
     faq: [
       {
         q: 'Claude Code Skill 跟 Anthropic Plugin 差在哪？',
