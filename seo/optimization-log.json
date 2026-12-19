@@ -1204,5 +1204,139 @@
     "indexingRequestedDate": "2026-12-19",
     "result": null,
     "resultNote": null
+  },
+  {
+    "date": "2026-12-20",
+    "type": "a_indexing",
+    "indexingMethod": "GSC URL Inspection API（sc-domain:yanchen.app）：12-18／12-19 未 PASS 的 179 個網址重查，97 已找到-目前尚未建立索引、63 Google 無法辨識的網址、6 已檢索-目前尚未建立索引、13 新收錄（含 12-19 補連結的 rtx-4070-wan22-i2v-loop、ai-image-gray-clay-pose-ab-test）",
+    "targets": [
+      {
+        "page": "/blog/taigi-tts-ai-video-mazu-comfyui-wan22/",
+        "url": "https://yanchen.app/blog/taigi-tts-ai-video-mazu-comfyui-wan22/",
+        "coverageState": "已找到 - 目前尚未建立索引",
+        "targetQuery": "免費台語 TTS / 台語語音合成 API / 閩南語 AI 配音",
+        "whySelected": "意傳兩支公開 API 實測（餵漢字 1.76 秒 vs 餵台羅 4.86 秒，3 句一致）、ComfyUI Wan2.2 RTX 4070 生 3 段畫面、37 秒雙字幕成片，5 張圖",
+        "baseline": {
+          "window28d": {
+            "start": "2026-11-20",
+            "end": "2026-12-17",
+            "impressions": 0,
+            "clicks": 0,
+            "position": null
+          },
+          "allTime": {
+            "impressions": 0,
+            "clicks": 0,
+            "note": "public/gsc-daily 全期此頁 0 曝光"
+          }
+        },
+        "linksAdded": [
+          {
+            "page": "/blog/ai-kids-cartoon-youtube-income-reel-test/",
+            "url": "https://yanchen.app/blog/ai-kids-cartoon-youtube-income-reel-test/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/taigi-tts-ai-video-mazu-comfyui-wan22/",
+            "after": "「沒有原生音訊」條目後加一句含連結「免費台語 TTS 接 Wan2.2 影片」 → /blog/taigi-tts-ai-video-mazu-comfyui-wan22/"
+          },
+          {
+            "page": "/blog/ig-choose-your-path-ai-horror-series-comfyui-wan22/",
+            "url": "https://yanchen.app/blog/ig-choose-your-path-ai-horror-series-comfyui-wan22/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/taigi-tts-ai-video-mazu-comfyui-wan22/",
+            "after": "「沒有聲音」條目後加一句含連結「免費台語 TTS 實測」 → /blog/taigi-tts-ai-video-mazu-comfyui-wan22/"
+          }
+        ],
+        "topicPage": "/blog/topics/ai-video/ 已列出此文（tagMatchers），topics.ts 不改"
+      },
+      {
+        "page": "/blog/sprite-stacking-skill-pseudo-3d-pixel-art/",
+        "url": "https://yanchen.app/blog/sprite-stacking-skill-pseudo-3d-pixel-art/",
+        "coverageState": "Google 無法辨識的網址",
+        "targetQuery": "Sprite Stacking 是什麼 / 偽 3D 像素 / sprite stacking 教學",
+        "whySelected": "danielwh2/sprite-stacking skill 實測：4 個原創物件跑切片器、150 行 canvas 渲染器做成可玩小遊戲，4 個坑與參數，4 張圖",
+        "baseline": {
+          "window28d": {
+            "start": "2026-11-20",
+            "end": "2026-12-17",
+            "impressions": 0,
+            "clicks": 0,
+            "position": null
+          },
+          "allTime": {
+            "impressions": 0,
+            "clicks": 0,
+            "note": "public/gsc-daily 全期此頁 0 曝光"
+          }
+        },
+        "linksAdded": [
+          {
+            "page": "/blog/pixelmotion-ai-sprite-animation/",
+            "url": "https://yanchen.app/blog/pixelmotion-ai-sprite-animation/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/sprite-stacking-skill-pseudo-3d-pixel-art/",
+            "after": "PNG Sprite Sheet 段後加一段含連結「Sprite Stacking 偽 3D」 → /blog/sprite-stacking-skill-pseudo-3d-pixel-art/"
+          },
+          {
+            "page": "/blog/teardown-claude-code-skill-3d-engine-pcx125/",
+            "url": "https://yanchen.app/blog/teardown-claude-code-skill-3d-engine-pcx125/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/sprite-stacking-skill-pseudo-3d-pixel-art/",
+            "after": "「適合誰用？」段末加一句含連結「Sprite Stacking 這個 skill」 → /blog/sprite-stacking-skill-pseudo-3d-pixel-art/"
+          },
+          {
+            "page": "/blog/topics/claude-code-skills/",
+            "url": "https://yanchen.app/blog/topics/claude-code-skills/",
+            "field": "src/lib/topics.ts articleSlugs",
+            "before": "未列出此文",
+            "after": "articleSlugs 加 sprite-stacking-skill-pseudo-3d-pixel-art"
+          }
+        ]
+      },
+      {
+        "page": "/blog/claude-stock-mcp-longbridge-taiwan/",
+        "url": "https://yanchen.app/blog/claude-stock-mcp-longbridge-taiwan/",
+        "coverageState": "已找到 - 目前尚未建立索引",
+        "targetQuery": "Claude 查台股 / 台股 MCP / Longbridge 台股",
+        "whySelected": "Longbridge MCP 無帳號 401 實測、340 行 Python 自寫免帳號台股 MCP，Claude 實查 2330／0050／AAPL，對證交所資料 8 項全符，4 張圖",
+        "baseline": {
+          "window28d": {
+            "start": "2026-11-20",
+            "end": "2026-12-17",
+            "impressions": 0,
+            "clicks": 0,
+            "position": null
+          },
+          "allTime": {
+            "impressions": 0,
+            "clicks": 0,
+            "note": "public/gsc-daily 全期此頁 0 曝光"
+          }
+        },
+        "linksAdded": [
+          {
+            "page": "/blog/claude-trading-skills-discipline-gate/",
+            "url": "https://yanchen.app/blog/claude-trading-skills-discipline-gate/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/claude-stock-mcp-longbridge-taiwan/",
+            "after": "「4 個紀律 skill 各管什麼？」段末加一句含連結「免帳號的台股 MCP」 → /blog/claude-stock-mcp-longbridge-taiwan/"
+          },
+          {
+            "page": "/blog/claude-code-lesson-4/",
+            "url": "https://yanchen.app/blog/claude-code-lesson-4/",
+            "field": "content（Firestore）",
+            "before": "無連到 /blog/claude-stock-mcp-longbridge-taiwan/",
+            "after": "Twinkle Hub MCP 段後加一段含連結「讓 Claude 查台股的 MCP」 → /blog/claude-stock-mcp-longbridge-taiwan/"
+          }
+        ],
+        "topicPage": "/blog/topics/claude-code/、/blog/topics/claude-code-skills/ 已列出此文（tagMatchers），topics.ts 不改"
+      }
+    ],
+    "publishMethod": "scripts/patch-article-content.mjs <slug> --apply（只更新 content + updateDate）；topics.ts 走 git push 部署",
+    "skipped": "首頁觀察期到 12-26 不動；12-18／12-19 的 6 篇目標與 14 天內改過的頁不當目標也不當連結來源；touchdesigner-rfid、threejs-low-poly-game-map 內容也紮實，但已收錄頁中沒有同主題文章可自然連過去，留待之後",
+    "sideFix": "claude-code-lesson-4 內文 15 個內部連結帶舊 /ai-lecturer-bob/blog/ 前綴（production 404，8 個目標頁改 /blog/ 後皆 200），patch-article-content.mjs 偵測到會拒寫，同次改成 /blog/",
+    "reviewDate": "2027-01-03",
+    "indexingRequestedDate": null,
+    "result": null,
+    "resultNote": null
   }
 ]
